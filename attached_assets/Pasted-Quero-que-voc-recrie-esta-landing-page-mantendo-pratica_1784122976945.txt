@@ -1,0 +1,320 @@
+Quero que você recrie esta landing page mantendo praticamente a mesma estrutura, espaçamentos, ordem das seções e experiência de navegação.
+
+IMPORTANTE:
+Não copie textos, imagens ou identidade visual. Utilize apenas a estrutura da página como referência.
+
+A nova página será para venda de um kit digital de +1000 Topos de Bolo Premium para imprimir.
+
+IDENTIDADE VISUAL
+
+Remova completamente as cores atuais (verde, azul e amarelo).
+
+Utilize uma identidade feminina e elegante.
+
+Paleta sugerida:
+
+Roxo #7C3AED
+Rosa #EC4899
+Lilás #C084FC
+Rosa Claro #FCE7F3
+Branco
+Cinza muito claro #FAFAFA
+
+Botões:
+
+Gradiente Rosa → Roxo
+Hover mais escuro
+Cantos arredondados
+
+Fonte:
+
+Poppins
+Inter
+
+Visual:
+
+clean
+premium
+delicado
+moderno
+feminino
+
+Adicionar sombras suaves em todos os cards.
+
+Bordas arredondadas em praticamente todos os elementos.
+
+Muito espaço em branco.
+
+HERO
+
+Headline:
+
++1000 Topos de Bolo Prontos Para Imprimir Que Deixam Qualquer Festa Muito Mais Bonita
+
+Subheadline:
+
+Economize tempo, surpreenda seus clientes e tenha centenas de modelos prontos para imprimir em alta qualidade.
+
+No lugar do vídeo:
+
+Adicionar uma grande imagem mockup mostrando diversos topos de bolo.
+
+Logo abaixo:
+
+Botão grande
+
+"QUERO GARANTIR MEU ACESSO"
+
+Cor:
+
+gradiente rosa/roxo
+
+Abaixo do botão:
+
+✓ Acesso imediato
+
+✓ Download automático
+
+✓ Arquivos em alta qualidade
+
+✓ Impressão ilimitada
+
+PRIMEIRA SEÇÃO
+
+Título:
+
+Você também passa por isso?
+
+Manter exatamente o mesmo layout com cards.
+
+Trocar os problemas por:
+
+• Fica sem ideias para novos temas
+
+• Demora horas criando um topo
+
+• Os clientes querem tudo para ontem
+
+• Precisa aumentar seu catálogo
+
+• Quer vender mais sem trabalhar mais
+
+• Comprar artes separadas sai caro
+
+Depois:
+
+Faixa grande destacada:
+
+"Foi pensando nisso que criamos o Kit com +1000 Topos de Bolo."
+
+SEÇÃO BENEFÍCIOS
+
+Mesmo layout.
+
+Título:
+
+Veja tudo que você recebe
+
+Subtítulo:
+
+Mais de 1000 modelos profissionais prontos para imprimir.
+
+Cards:
+
+✓ +1000 Topos de Bolo
+
+✓ Diversos temas infantis
+
+✓ Temas femininos
+
+✓ Temas masculinos
+
+✓ Arquivos em alta resolução
+
+✓ Impressão ilimitada
+
+✓ Atualizações
+
+✓ Download imediato
+
+PLANOS
+
+Manter exatamente a estrutura dos dois cards.
+
+Plano 1
+
+KIT ESSENCIAL
+
+R$ 9,90
+
+Pagamento único
+
+Inclui:
+
++100 Topos de Bolo
+
+Arquivos prontos
+
+Alta resolução
+
+Impressão ilimitada
+
+Botão:
+
+COMPRAR AGORA
+
+Card branco.
+
+Sem destaque.
+
+Plano 2
+
+KIT PREMIUM
+
+Mais Escolhido
+
+R$ 17,90
+
+Pagamento único
+
+Inclui:
+
++1000 Topos de Bolo
+
+Todos os temas
+
+Atualizações
+
+Alta resolução
+
+Impressão ilimitada
+
+Novos modelos exclusivos
+
+Botão grande rosa/roxo.
+
+Este card deve ser maior.
+
+Adicionar selo:
+
+MAIS ESCOLHIDO
+
+Borda em degradê rosa e roxo.
+
+Pequeno efeito glow.
+
+DEPOIMENTOS
+
+Mesmo layout.
+
+Trocar os depoimentos para pessoas que trabalham com festas.
+
+Exemplos:
+
+★★★★★
+
+"Em poucos dias já consegui vender vários kits. Valeu muito a pena."
+
+★★★★★
+
+"Os arquivos são lindos e muito fáceis de imprimir."
+
+★★★★★
+
+"Meu catálogo ficou enorme depois desse pacote."
+
+Adicionar fotos femininas.
+
+Adicionar selo:
+
+Verificado
+
+Logo abaixo:
+
++2.500 clientes satisfeitos
+
+★★★★★ 4.9
+
+GARANTIA
+
+Mesmo layout.
+
+Caixa grande.
+
+Ícone de escudo.
+
+Título:
+
+Garantia de 7 Dias
+
+Texto:
+
+Se por qualquer motivo você não gostar do material, devolvemos 100% do seu dinheiro.
+
+FAQ
+
+Adicionar perguntas:
+
+Como recebo?
+
+Posso imprimir quantas vezes quiser?
+
+Os arquivos possuem boa qualidade?
+
+Funciona em qualquer impressora?
+
+Recebo imediatamente?
+
+RODAPÉ
+
+Visual clean.
+
+Links:
+
+Política de Privacidade
+
+Termos de Uso
+
+Contato
+
+MICROINTERAÇÕES
+
+Adicionar:
+
+Animações suaves ao rolar
+
+Fade-in
+
+Hover nos cards
+
+Hover nos botões
+
+Leve escala nos planos
+
+Transições suaves
+
+RESPONSIVIDADE
+
+O site precisa ficar perfeito em:
+
+Desktop
+
+Tablet
+
+Celular
+
+No mobile:
+
+Os cards devem empilhar.
+
+Botões ocupam quase toda a largura.
+
+Texto sempre centralizado.
+
+OBJETIVO
+
+Quero que a página tenha aparência de uma landing page premium de alta conversão.
+
+O visitante deve sentir que está comprando um pacote profissional e completo.
+
+A estrutura deve permanecer praticamente igual à referência (Hero → Problemas → Benefícios → Planos → Depoimentos → Garantia → FAQ → Rodapé), porém toda a identidade visual deve ser feminina, moderna, elegante e voltada para a venda de Topos de Bolo, sem qualquer referência à Copa ou ao conteúdo original.
