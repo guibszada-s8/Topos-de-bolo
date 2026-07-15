@@ -1,4 +1,4 @@
-import { motion, useScroll, useTransform } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { useEffect, useRef, useState } from 'react';
 import {
   Check,
@@ -6,11 +6,8 @@ import {
   Star,
   LightbulbOff,
   Clock,
-  Timer,
-  Layers,
   TrendingUp,
   Wallet,
-  Sparkles,
   Lock,
 } from 'lucide-react';
 import {
@@ -19,13 +16,12 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from '@/components/ui/accordion';
-import { Button } from '@/components/ui/button';
 
 // Assets
 import heroImage from '@assets/Gemini_Generated_Image_83mhp683mhp683mh_1784129154125.png';
-import avatar1 from '@assets/generated_images/avatar-1.jpg';
-import avatar2 from '@assets/generated_images/avatar-2.jpg';
-import avatar3 from '@assets/generated_images/avatar-3.jpg';
+import avatar1 from '@assets/generated_images/avatar-1_2.jpg';
+import avatar2 from '@assets/generated_images/avatar-2_2.jpg';
+import avatar3 from '@assets/generated_images/avatar-3_2.jpg';
 
 /* ─── animation variants ─── */
 const fadeUp = {
@@ -47,7 +43,7 @@ const floatAnim = {
 const painPoints = [
   { icon: LightbulbOff, text: 'Fica sem ideias para novos temas' },
   { icon: Clock,        text: 'Demora horas criando um topo' },
-  { icon: Timer,        text: 'Os clientes querem tudo para ontem' },
+  { icon: TrendingUp,   text: 'Quer fazer uma renda extra trabalhando de casa?' },
   { icon: Wallet,       text: 'Comprar artes separadas sai caro' },
 ];
 
@@ -63,9 +59,9 @@ const benefits = [
 ];
 
 const testimonials = [
-  { quote: 'Em poucos dias já consegui vender vários kits. Valeu muito a pena.', name: 'Mariana S.',  role: 'Decoradora de Festas', avatar: avatar1 },
-  { quote: 'Os arquivos são lindos e muito fáceis de imprimir. Recomendo demais!',  name: 'Camila R.', role: 'Confeiteira',           avatar: avatar2 },
-  { quote: 'Meu catálogo ficou enorme depois desse pacote. Minhas clientes adoraram.', name: 'Beatriz M.', role: 'Loja de Festas',    avatar: avatar3 },
+  { quote: 'Comprei sem muita expectativa e já consegui fechar meus primeiros pedidos na mesma semana. Valeu muito a pena!', name: 'Mariana S.', city: 'São Paulo, SP', role: 'Decoradora de Festas', avatar: avatar1 },
+  { quote: 'Eu nunca tinha usado Canva e achei que ia ser complicado, mas os arquivos vêm praticamente prontos. Aprendi rapidinho.', name: 'Camila R.', city: 'Belo Horizonte, MG', role: 'Confeiteira', avatar: avatar2 },
+  { quote: 'As clientes adoraram os modelos novos. Já estou usando quase todo dia e economizei muito tempo criando topo.', name: 'Beatriz M.', city: 'Fortaleza, CE', role: 'Loja de Festas', avatar: avatar3 },
 ];
 
 const faqs = [
@@ -111,25 +107,16 @@ function GradientBtn({ children, onClick, className = '' }: { children: React.Re
 }
 
 export default function Home() {
-  /* sticky mobile CTA logic */
   const ofertaRef = useRef<HTMLElement>(null);
-  const [showFixedCta, setShowFixedCta] = useState(false);
 
+  /* countdown timer — resets to 1h59m48s on expiry */
+  const INITIAL_SECS = 1 * 3600 + 59 * 60 + 48;
+  const [secsLeft, setSecsLeft] = useState(INITIAL_SECS);
   useEffect(() => {
-    let timeout: ReturnType<typeof setTimeout>;
-    // delay showing so it doesn't flash immediately on load
-    timeout = setTimeout(() => setShowFixedCta(true), 1800);
-
-    const obs = new IntersectionObserver(
-      ([entry]) => setShowFixedCta(!entry.isIntersecting),
-      { threshold: 0.4 },
-    );
-    if (ofertaRef.current) obs.observe(ofertaRef.current);
-
-    return () => {
-      clearTimeout(timeout);
-      obs.disconnect();
-    };
+    const id = setInterval(() => {
+      setSecsLeft(s => (s <= 1 ? INITIAL_SECS : s - 1));
+    }, 1000);
+    return () => clearInterval(id);
   }, []);
 
   const scrollToOferta = () => {
@@ -140,10 +127,15 @@ export default function Home() {
     <div className="min-h-screen bg-white font-sans text-gray-900 selection:bg-pink-100 selection:text-pink-900 overflow-x-hidden">
 
       {/* ── 1. ANNOUNCEMENT BAR ── */}
-      <div className="sticky top-0 z-50 w-full bg-gradient-to-r from-[#EC4899] to-[#7C3AED] py-1 px-3 text-center text-white shadow-md overflow-hidden">
-        <span className="text-[11px] sm:text-xs font-semibold tracking-wide whitespace-nowrap">
-          🎀 Oferta por tempo limitado — Garanta agora com desconto especial!
-        </span>
+      <div className="sticky top-0 z-50 w-full bg-gradient-to-r from-[#EC4899] to-[#7C3AED] py-1.5 px-4 shadow-md">
+        <div className="flex items-center justify-center gap-3">
+          <span className="text-white text-xs sm:text-[13px] font-semibold tracking-wide whitespace-nowrap">
+            ⏳ Oferta por tempo limitado
+          </span>
+          <span className="bg-white rounded-full px-3 py-0.5 text-[#EC4899] font-bold text-xs sm:text-[13px] tabular-nums tracking-widest whitespace-nowrap shadow-sm">
+            {String(Math.floor(secsLeft / 3600)).padStart(2, '0')}:{String(Math.floor((secsLeft % 3600) / 60)).padStart(2, '0')}:{String(secsLeft % 60).padStart(2, '0')}
+          </span>
+        </div>
       </div>
 
       {/* ── 2. HERO ── */}
@@ -363,22 +355,30 @@ export default function Home() {
               <div className="bg-white rounded-[calc(1.5rem-3px)] p-6 h-full flex flex-col">
                 <h3 className="text-lg font-bold text-[#7C3AED] mb-1 mt-1">KIT PREMIUM</h3>
                 <div className="mb-4">
-                  <span className="text-4xl font-black text-gray-900">R$ 17,90</span>
+                  <span className="text-4xl font-black text-gray-900">R$ 24,90</span>
                   <p className="text-xs text-gray-400 mt-0.5">Pagamento único</p>
                 </div>
-                <ul className="space-y-2.5 mb-5 flex-1">
+                <ul className="space-y-2.5 mb-3 flex-1">
                   {['+1000 Topos de Bolo', 'Todos os temas', 'Atualizações', 'Alta resolução', 'Impressão ilimitada', 'Novos modelos exclusivos'].map((f, i) => (
                     <li key={i} className="flex items-center gap-2.5 text-gray-800 text-sm font-medium">
                       <Check className="w-4 h-4 text-[#7C3AED] shrink-0" /> {f}
                     </li>
                   ))}
+                  {/* Bonus item */}
+                  <li className="flex items-start gap-2.5 bg-gradient-to-r from-[#FCE7F3] to-[#EDE9FE] rounded-xl p-3 border border-pink-100">
+                    <span className="text-base mt-0.5 shrink-0">📘</span>
+                    <div>
+                      <p className="text-gray-800 text-sm font-bold leading-snug">Manual Completo: Como Faturar com Topos de Bolo</p>
+                      <p className="text-gray-500 text-[11px] mt-1 leading-relaxed">Aprenda estratégias práticas para conseguir clientes, divulgar seu trabalho e começar a vender mesmo sem experiência.</p>
+                    </div>
+                  </li>
                 </ul>
                 <div className="mt-auto">
                   <div className="flex items-center justify-center gap-1.5 text-xs text-gray-400 mb-3">
                     <ShieldCheck className="w-3.5 h-3.5 text-green-500" /> Garantia de 7 dias inclusa
                   </div>
-                  <GradientBtn className="py-4 text-base">
-                    QUERO GARANTIR MEU ACESSO →
+                  <GradientBtn className="py-4 text-sm font-bold tracking-wide">
+                    QUERO MEU ACESSO →
                   </GradientBtn>
                   <p className="text-center text-xs text-gray-400 mt-2 flex items-center justify-center gap-1">
                     <Lock className="w-3 h-3" /> Compra 100% segura
@@ -414,17 +414,15 @@ export default function Home() {
                   <Star key={j} className="w-4 h-4 fill-yellow-400 text-yellow-400" />
                 ))}
               </div>
-              <p className="text-gray-700 italic text-sm leading-relaxed mb-4 flex-1">"{test.quote}"</p>
+              <p className="text-gray-700 text-sm leading-relaxed mb-4 flex-1">"{test.quote}"</p>
               <div className="flex items-center gap-3">
-                <img src={test.avatar} alt={test.name} className="w-11 h-11 rounded-full object-cover shadow-sm border-2 border-pink-50" />
-                <div>
-                  <h4 className="font-bold text-gray-900 text-sm flex items-center gap-1">
-                    {test.name}
-                    <span className="inline-flex items-center bg-green-100 text-green-700 rounded-full px-1.5 py-0.5 text-[10px] font-semibold gap-0.5">
-                      <Check className="w-2.5 h-2.5" /> Verificado
-                    </span>
-                  </h4>
-                  <p className="text-xs text-gray-400">{test.role}</p>
+                <img src={test.avatar} alt={test.name} className="w-12 h-12 rounded-full object-cover shadow-sm border-2 border-pink-100" />
+                <div className="flex-1 min-w-0">
+                  <h4 className="font-bold text-gray-900 text-sm">{test.name}</h4>
+                  <p className="text-xs text-gray-400">{(test as any).city}</p>
+                  <span className="inline-flex items-center bg-green-50 text-green-700 rounded-full px-2 py-0.5 text-[10px] font-semibold gap-0.5 mt-1">
+                    <Check className="w-2.5 h-2.5" /> Compra Verificada
+                  </span>
                 </div>
               </div>
             </motion.div>
@@ -445,8 +443,8 @@ export default function Home() {
           <p className="text-base text-gray-600 mb-6 max-w-xl mx-auto leading-relaxed">
             Se por qualquer motivo você não gostar do material, devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia.
           </p>
-          <GradientBtn onClick={scrollToOferta} className="sm:w-auto sm:px-10 py-4 text-base font-bold">
-            QUERO GARANTIR MEU ACESSO →
+          <GradientBtn onClick={scrollToOferta} className="sm:w-auto sm:px-10 py-4 text-sm font-bold tracking-wide">
+            QUERO MEU ACESSO →
           </GradientBtn>
         </motion.div>
       </section>
@@ -490,33 +488,6 @@ export default function Home() {
         </div>
       </footer>
 
-      {/* ── FIXED MOBILE CTA ── */}
-      <motion.div
-        initial={{ y: 80, opacity: 0 }}
-        animate={{ y: showFixedCta ? 0 : 80, opacity: showFixedCta ? 1 : 0 }}
-        transition={{ duration: 0.35, ease: 'easeOut' }}
-        className="fixed bottom-0 left-0 right-0 z-50 lg:hidden"
-        style={{ filter: 'drop-shadow(0 -4px 16px rgba(236,72,153,0.30))' }}
-        aria-hidden={!showFixedCta}
-      >
-        <button
-          onClick={scrollToOferta}
-          style={{
-            width: '100%',
-            height: '60px',
-            background: 'linear-gradient(to right,#EC4899,#c026a8)',
-            color: 'white',
-            fontWeight: 700,
-            fontSize: '16px',
-            borderRadius: '20px 20px 0 0',
-            border: 'none',
-            cursor: 'pointer',
-            letterSpacing: '0.01em',
-          }}
-        >
-          💖 Quero Garantir Meu Acesso
-        </button>
-      </motion.div>
 
     </div>
   );

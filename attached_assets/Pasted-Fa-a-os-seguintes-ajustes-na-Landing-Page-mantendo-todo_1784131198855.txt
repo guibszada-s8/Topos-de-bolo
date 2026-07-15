@@ -1,0 +1,178 @@
+Faça os seguintes ajustes na Landing Page mantendo todo o restante exatamente como está.
+
+========================================================
+1. BARRA SUPERIOR
+========================================================
+
+Simplifique completamente a barra superior.
+
+Remova o texto atual.
+
+Deixe apenas:
+
+⏳ Oferta por tempo limitado
+
+Ao lado direito adicione um contador regressivo em tempo real.
+
+Formato:
+
+01:59:48
+
+O contador deve atualizar automaticamente.
+
+Visual:
+
+• Fundo rosa
+• Texto branco
+• Contador dentro de uma pequena cápsula branca com números em rosa
+• Muito elegante
+• Apenas uma linha
+
+Nada além disso.
+
+========================================================
+2. SEÇÃO "VOCÊ TAMBÉM PASSA POR ISSO?"
+========================================================
+
+Substitua o card que atualmente diz algo parecido com:
+
+"Os clientes querem tudo para ontem"
+
+por uma dor muito mais forte relacionada à renda extra.
+
+Exemplo de copy:
+
+💰 Quer fazer uma renda extra, mas não sabe por onde começar?
+
+ou
+
+💸 Gostaria de ganhar dinheiro trabalhando de casa?
+
+ou
+
+✨ Sonha em transformar sua criatividade em uma renda mensal?
+
+Escolha a opção que mais combinar com o restante da Landing.
+
+A linguagem deve ser natural.
+
+Conversar diretamente com mulheres que querem começar um negócio.
+
+========================================================
+3. PLANO PREMIUM
+========================================================
+
+Atualize o Plano Premium.
+
+Preço:
+
+R$ 24,90
+
+Corrija qualquer preço antigo.
+
+O botão deve ficar:
+
+QUERO MEU ACESSO
+
+(remover a palavra "Garantir")
+
+Dentro da lista de benefícios adicione um novo bônus:
+
+📘 Manual Completo:
+Como Faturar com Topos de Bolo
+
+Esse benefício deve aparecer junto aos demais itens inclusos.
+
+Explique rapidamente abaixo:
+
+"Aprenda estratégias práticas para conseguir clientes, divulgar seu trabalho e começar a vender mesmo sem experiência."
+
+Esse benefício deve parecer extremamente valioso.
+
+========================================================
+4. RELATOS
+========================================================
+
+Troque completamente as imagens dos depoimentos.
+
+As fotos atuais parecem artificiais.
+
+Utilize fotos muito mais naturais.
+
+Perfis de mulheres brasileiras.
+
+Idades variadas.
+
+Expressões espontâneas.
+
+Nada com aparência de banco de imagens.
+
+Os depoimentos também precisam parecer conversas reais.
+
+Escreva relatos mais brasileiros.
+
+Mais naturais.
+
+Mais humanos.
+
+Exemplos do estilo:
+
+"Comprei sem muita expectativa e já consegui fazer meus primeiros pedidos na mesma semana. Valeu muito a pena."
+
+"Eu nunca tinha usado Canva e achei que seria difícil, mas consegui aprender rapidinho."
+
+"Já economizei um monte de tempo porque os moldes praticamente vêm prontos."
+
+"As clientes adoraram os modelos novos. Já estou usando praticamente todos os dias."
+
+Evite depoimentos exagerados.
+
+Nada de frases como:
+
+"Mudou minha vida."
+
+"Faturei milhões."
+
+Quero depoimentos curtos.
+
+Naturais.
+
+Espontâneos.
+
+Com linguagem brasileira.
+
+========================================================
+5. APARÊNCIA DOS DEPOIMENTOS
+========================================================
+
+Cada depoimento deve parecer uma avaliação real.
+
+Adicionar:
+
+★★★★★
+
+Nome
+
+Cidade
+
+Foto
+
+Texto
+
+Pequeno selo:
+
+✔ Compra Verificada
+
+Visual semelhante às avaliações de grandes lojas virtuais.
+
+========================================================
+6. REVISÃO FINAL
+========================================================
+
+Revise toda a Landing procurando qualquer texto que pareça robótico.
+
+Toda a comunicação deve soar como se tivesse sido escrita por uma pessoa brasileira.
+
+O objetivo é gerar identificação imediata e aumentar a confiança.
+
+Nenhuma alteração deve prejudicar a identidade visual já criada.
