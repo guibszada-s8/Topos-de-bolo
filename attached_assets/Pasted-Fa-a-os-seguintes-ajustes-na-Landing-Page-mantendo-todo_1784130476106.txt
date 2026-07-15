@@ -1,0 +1,142 @@
+Faça os seguintes ajustes na Landing Page mantendo todo o restante do design exatamente como está.
+
+======================================================
+1. BARRA SUPERIOR (TOPO)
+======================================================
+
+O aviso:
+
+"🎀 Oferta por tempo limitado — Garanta agora com desconto especial"
+
+está ocupando duas linhas.
+
+Quero que essa barra fique muito mais elegante.
+
+Reduza o tamanho da fonte para que o texto ocupe apenas UMA ÚNICA LINHA em desktop e também na maior parte dos celulares.
+
+Se necessário:
+
+- diminua levemente o padding vertical;
+- reduza o tamanho da fonte;
+- diminua o espaçamento entre o emoji e o texto.
+
+A barra deve parecer fina e discreta, sem chamar mais atenção que a Hero.
+
+======================================================
+2. HERO
+======================================================
+
+Remova completamente este texto:
+
+"Economize tempo, surpreenda seus clientes e tenha centenas de modelos prontos para imprimir em alta qualidade."
+
+Não substitua por outro.
+
+Apenas remova.
+
+Com isso, aumente o espaço disponível para a Headline principal.
+
+Quero que o título fique mais respirado e tenha muito mais destaque visual.
+
+A Hero deve ficar mais limpa.
+
+======================================================
+3. BOTÃO PRINCIPAL
+======================================================
+
+Troque o texto:
+
+"QUERO GARANTIR MEU ACESSO AGORA"
+
+por
+
+"QUERO MEU ACESSO AGORA"
+
+Além disso, o texto atualmente está ultrapassando o botão.
+
+Corrija isso.
+
+O botão deve:
+
+• aumentar um pouco a largura;
+OU
+
+• diminuir levemente a fonte;
+
+OU
+
+• reduzir o padding horizontal.
+
+Faça o que for necessário para que o texto fique perfeitamente centralizado.
+
+Nenhuma palavra pode sair da caixa rosa.
+
+O botão precisa parecer premium.
+
+======================================================
+4. SEÇÃO "VOCÊ TAMBÉM PASSA POR ISSO?"
+======================================================
+
+A seção está muito longa.
+
+Reduza de 6 problemas para apenas 4.
+
+Escolha apenas as dores mais importantes.
+
+Quero quatro cards maiores.
+
+Com mais espaço interno.
+
+Mais bonitos.
+
+Mais fáceis de ler.
+
+Remova completamente os outros dois cards.
+
+======================================================
+5. DISTRIBUIÇÃO DOS 4 CARDS
+======================================================
+
+Desktop:
+
+2 linhas
+
+2 colunas
+
+(2x2)
+
+Tablet:
+
+2 colunas
+
+Mobile:
+
+1 coluna
+
+Todos os cards devem possuir exatamente a mesma altura.
+
+======================================================
+6. ESPAÇAMENTO
+======================================================
+
+Como a seção terá apenas quatro cards, reduza sua altura.
+
+Remova espaços vazios.
+
+A próxima seção deve começar logo em seguida.
+
+======================================================
+7. REVISÃO GERAL
+======================================================
+
+Revise novamente toda a Hero procurando qualquer elemento desalinhado.
+
+Nenhum botão pode ficar com texto cortado.
+
+Nenhum título pode quebrar de forma estranha.
+
+Nenhum bloco pode parecer apertado.
+
+Toda a primeira dobra deve parecer extremamente organizada.
+
+Quero uma Hero limpa, feminina, elegante e altamente profissional.

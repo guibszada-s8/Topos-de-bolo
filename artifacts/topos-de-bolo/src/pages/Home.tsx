@@ -48,8 +48,6 @@ const painPoints = [
   { icon: LightbulbOff, text: 'Fica sem ideias para novos temas' },
   { icon: Clock,        text: 'Demora horas criando um topo' },
   { icon: Timer,        text: 'Os clientes querem tudo para ontem' },
-  { icon: Layers,       text: 'Precisa aumentar seu catálogo' },
-  { icon: TrendingUp,   text: 'Quer vender mais sem trabalhar mais' },
   { icon: Wallet,       text: 'Comprar artes separadas sai caro' },
 ];
 
@@ -142,8 +140,10 @@ export default function Home() {
     <div className="min-h-screen bg-white font-sans text-gray-900 selection:bg-pink-100 selection:text-pink-900 overflow-x-hidden">
 
       {/* ── 1. ANNOUNCEMENT BAR ── */}
-      <div className="sticky top-0 z-50 w-full bg-gradient-to-r from-[#EC4899] to-[#7C3AED] py-2 px-4 text-center text-white text-sm font-medium shadow-md">
-        🎀 Oferta por tempo limitado — Garanta agora com desconto especial!
+      <div className="sticky top-0 z-50 w-full bg-gradient-to-r from-[#EC4899] to-[#7C3AED] py-1 px-3 text-center text-white shadow-md overflow-hidden">
+        <span className="text-[11px] sm:text-xs font-semibold tracking-wide whitespace-nowrap">
+          🎀 Oferta por tempo limitado — Garanta agora com desconto especial!
+        </span>
       </div>
 
       {/* ── 2. HERO ── */}
@@ -167,13 +167,6 @@ export default function Home() {
                 <span style={{ color: '#EC4899' }}>faturar muito</span>
               </span>
             </motion.h1>
-
-            <motion.p
-              initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}
-              className="text-base md:text-lg text-gray-600 mb-4 max-w-lg mx-auto lg:mx-0 leading-relaxed"
-            >
-              Economize tempo, surpreenda seus clientes e tenha centenas de modelos prontos para imprimir em alta qualidade.
-            </motion.p>
 
             {/* benefits mini-list */}
             <motion.ul
@@ -208,8 +201,8 @@ export default function Home() {
             </motion.div>
 
             <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}>
-              <GradientBtn onClick={scrollToOferta} className="sm:w-auto sm:px-10 py-4 text-base md:text-lg">
-                QUERO GARANTIR MEU ACESSO →
+              <GradientBtn onClick={scrollToOferta} className="sm:w-auto sm:px-12 py-4 text-sm font-bold tracking-wide">
+                QUERO MEU ACESSO AGORA →
               </GradientBtn>
             </motion.div>
 
@@ -265,17 +258,17 @@ export default function Home() {
 
           <motion.div
             initial="hidden" whileInView="visible" viewport={{ once: true }} variants={stagger}
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-7"
+            className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-7 items-stretch"
           >
             {painPoints.map((point, i) => (
               <motion.div
                 key={i} variants={fadeUp}
-                className="bg-white p-5 rounded-2xl shadow-[0_4px_20px_rgb(0,0,0,0.04)] hover:shadow-[0_6px_24px_rgba(236,72,153,0.10)] transition-all duration-300 hover:scale-[1.02] flex items-center gap-3"
+                className="bg-white p-7 rounded-2xl shadow-[0_4px_20px_rgb(0,0,0,0.05)] hover:shadow-[0_6px_28px_rgba(236,72,153,0.12)] transition-all duration-300 hover:scale-[1.02] flex items-center gap-4 h-full"
               >
-                <div className="w-11 h-11 rounded-xl bg-pink-50 flex items-center justify-center flex-shrink-0 text-[#EC4899]">
-                  <point.icon className="w-5 h-5" />
+                <div className="w-14 h-14 rounded-2xl bg-pink-50 flex items-center justify-center flex-shrink-0 text-[#EC4899]">
+                  <point.icon className="w-6 h-6" />
                 </div>
-                <p className="text-gray-700 font-medium text-sm md:text-base">{point.text}</p>
+                <p className="text-gray-700 font-semibold text-base leading-snug">{point.text}</p>
               </motion.div>
             ))}
           </motion.div>
