@@ -515,7 +515,7 @@ export default function Home() {
                 <p className="text-xs text-gray-400 mt-0.5">Pagamento único</p>
               </div>
               <ul className="space-y-2.5 mb-5 flex-1">
-                {['+100 Topos de Bolo', 'Arquivos prontos', 'Alta resolução', 'Impressão ilimitada'].map((f, i) => (
+                {['+120 Topos de Bolo', 'Arquivos prontos', 'Alta resolução', 'Impressão ilimitada'].map((f, i) => (
                   <li key={i} className="flex items-center gap-2.5 text-gray-700 text-sm">
                     <Check className="w-4 h-4 text-[#EC4899] shrink-0" /> {f}
                   </li>
@@ -526,7 +526,7 @@ export default function Home() {
                   <ShieldCheck className="w-3.5 h-3.5 text-green-500" /> Garantia de 7 dias inclusa
                 </div>
                 <button
-                  onClick={scrollToOferta}
+                  onClick={() => window.open('https://pay.wiapy.com/6a58e493ce075c6b0a30bf24', '_blank')}
                   className="w-full py-4 text-base font-bold rounded-full border-2 border-gray-200 text-gray-700 hover:border-[#EC4899] hover:text-[#EC4899] transition-all duration-200 hover:scale-[1.02]"
                 >
                   COMPRAR AGORA
@@ -568,7 +568,7 @@ export default function Home() {
                   <div className="flex items-center justify-center gap-1.5 text-xs text-gray-400 mb-3">
                     <ShieldCheck className="w-3.5 h-3.5 text-green-500" /> Garantia de 7 dias inclusa
                   </div>
-                  <GradientBtn className="py-4 text-sm font-bold tracking-wide">
+                  <GradientBtn onClick={() => window.open('https://pay.wiapy.com/9J-tPvDW0W3b', '_blank')} className="py-4 text-sm font-bold tracking-wide">
                     QUERO MEU ACESSO →
                   </GradientBtn>
                   <p className="text-center text-xs text-gray-400 mt-2 flex items-center justify-center gap-1">

@@ -1,0 +1,145 @@
+Faça os seguintes ajustes na Landing Page mantendo toda a identidade visual exatamente como está.
+
+
+
+========================================================
+
+1. ALTERAR O PLANO BÁSICO
+
+========================================================
+
+
+
+Atualize completamente o Plano Básico.
+
+
+
+Onde atualmente aparece:
+
+
+
++100 Topos de Bolo 
+
+
+
+Substitua por:
+
+
+
++120 Topos de Bolo
+
+
+
+Mantenha o restante da identidade visual.
+
+
+
+O Plano Básico deve deixar claro que é uma versão de entrada.
+
+
+
+========================================================
+
+
+
+========================================================
+
+3. LINK DO CHECKOUT - PLANO BÁSICO
+
+========================================================
+
+
+
+Configure o botão de compra do Plano Básico para abrir o seguinte link:
+
+
+
+https://pay.wiapy.com/6a58e493ce075c6b0a30bf24 
+
+
+
+(O botão deve permanecer exatamente igual, alterando apenas o destino do clique.)
+
+
+
+========================================================
+
+4. LINK DO CHECKOUT - PLANO PREMIUM
+
+========================================================
+
+
+
+Configure o botão de compra do Plano Premium para abrir o seguinte link:
+
+https://pay.wiapy.com/9J-tPvDW0W3b
+
+
+
+
+
+
+
+
+
+(O botão deve permanecer exatamente igual, alterando apenas o destino do clique.)
+
+
+
+========================================================
+
+5. COMPORTAMENTO DOS BOTÕES
+
+========================================================
+
+
+
+Todos os botões de compra devem abrir o checkout correspondente.
+
+
+
+Plano Básico → Checkout de R$9,90
+
+
+
+Plano Premium → Checkout de R$24,90
+
+
+
+Abrir em uma nova aba (target="_blank"), preservando a Landing Page aberta.
+
+
+
+========================================================
+
+6. REVISÃO GERAL
+
+========================================================
+
+
+
+Verifique se:
+
+
+
+✓ Todos os CTAs do Plano Básico direcionam para o checkout de R$9,90.
+
+
+
+✓ Todos os CTAs do Plano Premium direcionam para o checkout de R$24,90.
+
+
+
+✓ Nenhum botão ficou sem link.
+
+
+
+✓ Os preços, benefícios e quantidade de topos estão consistentes em toda a Landing.
+
+
+
+✓ O Plano Premium continua sendo visualmente mais destacado para incentivar a escolha da oferta de maior valor.
+
+
+
+Não altere nenhuma outra seção da Landing Page além das mudanças solicitadas acima.
