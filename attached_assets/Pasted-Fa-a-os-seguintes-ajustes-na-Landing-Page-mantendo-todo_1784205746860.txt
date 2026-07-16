@@ -1,0 +1,171 @@
+Faça os seguintes ajustes na Landing Page mantendo todo o restante exatamente como está.
+
+========================================================
+1. DEPOIMENTOS MAIS NATURAIS
+========================================================
+
+Quero que a seção de depoimentos pareça muito mais real.
+
+As fotos atuais ainda parecem artificiais.
+
+Substitua por fotos de mulheres brasileiras com aparência totalmente natural.
+
+Requisitos:
+
+• Selfies comuns
+• Fotos de WhatsApp
+• Fotos caseiras
+• Boa iluminação
+• Expressão espontânea
+• Idades variadas
+• Nada com aparência de banco de imagens
+• Nada muito produzido
+• Aparência de clientes reais
+
+O objetivo é que pareçam depoimentos enviados por clientes de verdade.
+
+========================================================
+2. ALTERAR O PRIMEIRO RELATO
+========================================================
+
+Troque completamente o primeiro depoimento.
+
+Quero um relato curto, descontraído e muito brasileiro.
+
+Texto:
+
+"Devia ter comprado antes mulher kkkkkkk 😂
+Facilitou demais minha rotina e agora faço meus pedidos muito mais rápido."
+
+Mantenha apenas esse depoimento um pouco mais descontraído.
+
+Os demais continuam naturais, porém um pouco mais sérios.
+
+========================================================
+3. TROCAR A FOTO DA HERO
+========================================================
+
+Vou enviar uma nova imagem para utilizar na capa da Landing.
+
+Substitua apenas a imagem.
+
+NÃO altere:
+
+• tamanho;
+• posição;
+• proporção;
+• animação;
+• sombras;
+• bordas;
+• layout;
+• responsividade.
+
+Apenas troque a imagem atual pela nova mantendo exatamente o mesmo espaço ocupado na Hero.
+
+A nova imagem deve herdar automaticamente todas as configurações da anterior.
+
+========================================================
+4. CARROSSEL DOS BOLOS
+========================================================
+
+Melhore completamente a animação da galeria de bolos.
+
+Hoje a movimentação parece artificial.
+
+Quero uma animação extremamente fluida.
+
+Ela deve lembrar o movimento de um carrossel premium.
+
+========================================================
+5. VELOCIDADE
+========================================================
+
+Quando a seção aparecer na tela:
+
+O carrossel inicia um pouco mais rápido.
+
+Após aproximadamente 2 segundos...
+
+A velocidade diminui suavemente.
+
+Depois continua em velocidade constante.
+
+Nada brusco.
+
+Nada travando.
+
+Tudo extremamente fluido.
+
+========================================================
+6. MOVIMENTO
+========================================================
+
+As imagens devem deslizar continuamente.
+
+Sem "pulos".
+
+Sem reiniciar de forma perceptível.
+
+Quando chegar ao final...
+
+Continuar infinitamente.
+
+Loop perfeito.
+
+O usuário praticamente não deve perceber onde começa ou termina.
+
+========================================================
+7. TODAS AS FOTOS DEVEM APARECER
+========================================================
+
+Garanta que todas as fotos enviadas sejam exibidas.
+
+Nenhuma imagem pode ficar escondida.
+
+Nenhuma pode deixar de aparecer durante o loop.
+
+O carrossel deve percorrer todas as imagens antes de reiniciar.
+
+Se necessário, utilize duplicação inteligente apenas para criar um loop infinito sem cortes, mas mantendo a exibição de todas as fotos originais.
+
+========================================================
+8. RESPONSIVIDADE
+========================================================
+
+Desktop:
+
+As fotos devem ocupar praticamente toda a largura da seção.
+
+Mobile:
+
+As imagens continuam grandes.
+
+Sem cortes.
+
+Sem deformação.
+
+A rolagem deve continuar extremamente fluida.
+
+Permitir também que o usuário deslize manualmente com o dedo sem interromper o funcionamento do carrossel.
+
+========================================================
+9. REVISÃO FINAL
+========================================================
+
+Revise toda a seção de depoimentos e da galeria.
+
+Verifique se:
+
+✓ as fotos parecem reais;
+
+✓ os relatos têm linguagem brasileira e espontânea;
+
+✓ o primeiro depoimento transmite proximidade e autenticidade;
+
+✓ a nova imagem da Hero foi aplicada mantendo exatamente o mesmo layout;
+
+✓ o carrossel dos bolos está suave, contínuo e exibe todas as fotos corretamente;
+
+✓ não há travamentos, cortes ou mudanças bruscas de velocidade.
+
+O resultado deve passar a sensação de uma marca confiável, com clientes reais e trabalhos reais, aumentando a credibilidade e a percepção de valor da Landing Page.

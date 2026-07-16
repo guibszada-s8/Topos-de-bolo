@@ -18,36 +18,87 @@ import {
 } from '@/components/ui/accordion';
 
 // Assets
-import heroImage from '@assets/Gemini_Generated_Image_83mhp683mhp683mh_1784129154125.png';
+import heroImage from '@assets/hero-image-new.png';
 import canvaLogo from '@assets/canva-logo.png';
-import avatar1 from '@assets/generated_images/avatar-1_2.jpg';
-import avatar2 from '@assets/generated_images/avatar-2_2.jpg';
-import avatar3 from '@assets/generated_images/avatar-3_2.jpg';
+import avatar1 from '@assets/generated_images/avatar-1_3.jpg';
+import avatar2 from '@assets/generated_images/avatar-2_3.jpg';
+import avatar3 from '@assets/generated_images/avatar-3_3.jpg';
 import gallery1 from '@assets/gallery-1.png';
 import gallery2 from '@assets/gallery-2.png';
 import gallery3 from '@assets/gallery-3.png';
 import gallery4 from '@assets/gallery-4.png';
 
 /* ─── Gallery Carousel ─── */
-const GALLERY_CSS = `
-@keyframes gallery-scroll {
-  from { transform: translateX(0); }
-  to   { transform: translateX(-50%); }
-}
-.gallery-track { animation: gallery-scroll 26s linear infinite; }
-.gallery-track:hover { animation-play-state: paused; }
-`;
 function GalleryCarousel() {
+  const containerRef = useRef<HTMLDivElement>(null);
+  const trackRef = useRef<HTMLDivElement>(null);
+  const rafRef = useRef<number | null>(null);
+  const posRef = useRef(0);
+  const startTsRef = useRef<number | null>(null);
+  const pausedRef = useRef(false);
+  const inView = useInView(containerRef, { once: true, margin: '-80px' });
+
+  useEffect(() => {
+    if (!inView) return;
+    const track = trackRef.current;
+    if (!track) return;
+
+    const FAST = 3.2;    // px/frame — initial burst
+    const CRUISE = 1.1;  // px/frame — sustained speed
+    const EASE_MS = 2400; // ms to ease from fast → cruise
+
+    function tick(ts: number) {
+      if (startTsRef.current === null) startTsRef.current = ts;
+      const elapsed = ts - startTsRef.current;
+
+      if (!pausedRef.current) {
+        const t = Math.min(elapsed / EASE_MS, 1);
+        // ease-out cubic: fast start → smooth deceleration to cruise
+        const eased = 1 - (1 - t) ** 3;
+        const speed = FAST + (CRUISE - FAST) * eased;
+
+        posRef.current -= speed;
+
+        // Seamless loop: snap back by exactly half the track width
+        const halfW = track.scrollWidth / 2;
+        if (posRef.current <= -halfW) {
+          posRef.current += halfW;
+        }
+
+        track.style.transform = `translate3d(${posRef.current}px,0,0)`;
+      }
+
+      rafRef.current = requestAnimationFrame(tick);
+    }
+
+    rafRef.current = requestAnimationFrame(tick);
+    return () => {
+      if (rafRef.current !== null) cancelAnimationFrame(rafRef.current);
+    };
+  }, [inView]);
+
   const doubled = [...galleryImages, ...galleryImages];
+
   return (
-    <div className="relative overflow-hidden w-full select-none">
-      <style>{GALLERY_CSS}</style>
-      <div className="gallery-track flex gap-3">
+    <div
+      ref={containerRef}
+      className="relative overflow-hidden w-full select-none"
+      onMouseEnter={() => { pausedRef.current = true; }}
+      onMouseLeave={() => { pausedRef.current = false; }}
+      onTouchStart={() => { pausedRef.current = true; }}
+      onTouchEnd={() => { pausedRef.current = false; }}
+      onTouchCancel={() => { pausedRef.current = false; }}
+    >
+      <div
+        ref={trackRef}
+        className="flex gap-3"
+        style={{ width: 'max-content', willChange: 'transform' }}
+      >
         {doubled.map((img, i) => (
           <div
             key={i}
-            className="shrink-0 overflow-hidden rounded-2xl shadow-[0_4px_18px_rgba(0,0,0,0.10)] hover:scale-[1.03] hover:shadow-[0_8px_30px_rgba(0,0,0,0.16)] transition-all duration-300 cursor-pointer"
-            style={{ width: 'clamp(260px, 36vw, 400px)', height: 'clamp(260px, 36vw, 400px)' }}
+            className="shrink-0 overflow-hidden rounded-2xl shadow-[0_4px_18px_rgba(0,0,0,0.10)] hover:scale-[1.03] hover:shadow-[0_8px_30px_rgba(0,0,0,0.16)] transition-shadow duration-300 cursor-pointer"
+            style={{ width: 'clamp(280px, 38vw, 440px)', height: 'clamp(280px, 38vw, 440px)' }}
           >
             <img
               src={img.src}
@@ -127,7 +178,7 @@ const galleryImages = [
 ];
 
 const testimonials = [
-  { quote: 'Comprei sem muita expectativa e já consegui fechar meus primeiros pedidos na mesma semana. Valeu muito a pena!', name: 'Mariana S.', city: 'São Paulo, SP', role: 'Decoradora de Festas', avatar: avatar1 },
+  { quote: 'Devia ter comprado antes mulher kkkkkkk 😂 Facilitou demais minha rotina e agora faço meus pedidos muito mais rápido.', name: 'Mariana S.', city: 'São Paulo, SP', role: 'Decoradora de Festas', avatar: avatar1 },
   { quote: 'Eu nunca tinha usado Canva e achei que ia ser complicado, mas os arquivos vêm praticamente prontos. Aprendi rapidinho.', name: 'Camila R.', city: 'Belo Horizonte, MG', role: 'Confeiteira', avatar: avatar2 },
   { quote: 'As clientes adoraram os modelos novos. Já estou usando quase todo dia e economizei muito tempo criando topo.', name: 'Beatriz M.', city: 'Fortaleza, CE', role: 'Loja de Festas', avatar: avatar3 },
 ];
