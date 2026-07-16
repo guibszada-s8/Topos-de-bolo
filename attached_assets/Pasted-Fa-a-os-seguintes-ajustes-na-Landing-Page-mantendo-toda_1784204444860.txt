@@ -1,0 +1,177 @@
+Faça os seguintes ajustes na Landing Page mantendo toda a identidade visual atual.
+
+========================================================
+1. REMOVER TEXTO DESNECESSÁRIO
+========================================================
+
+Remova completamente o texto:
+
+"Os valores abaixo são apenas exemplos ilustrativos para demonstrar o potencial de faturamento."
+
+Não substitua por nenhum outro texto.
+
+A tabela deve ficar mais limpa e objetiva.
+
+========================================================
+2. DESTACAR OS NÍVEIS
+========================================================
+
+Quero dar mais destaque aos níveis de faturamento.
+
+Os títulos:
+
+INICIANTE
+
+INTERMEDIÁRIO
+
+AVANÇADO
+
+devem receber um tratamento visual diferenciado.
+
+Utilize a seguinte hierarquia de cores:
+
+INICIANTE
+
+Rosa claro
+
+INTERMEDIÁRIO
+
+Rosa médio
+
+AVANÇADO
+
+Rosa mais forte da identidade visual
+
+O visitante deve identificar imediatamente a evolução dos níveis.
+
+Não utilize emojis.
+
+Não utilize ícones.
+
+Apenas tipografia elegante.
+
+========================================================
+3. SUBSTITUIR A SEÇÃO
+========================================================
+
+Remova completamente a seção:
+
+"Foi pensando nisso que criamos o Kit com +1000 Topos de Bolo."
+
+Ela será substituída por uma galeria visual.
+
+========================================================
+4. NOVA SEÇÃO
+========================================================
+
+Título:
+
+Veja alguns trabalhos feitos com nossos Topos
+
+Subtítulo:
+
+Alguns dos nossos clientes já utilizando o Kit para criar trabalhos incríveis.
+
+========================================================
+5. GALERIA HORIZONTAL
+========================================================
+
+Vou fornecer várias fotos reais de bolos decorados utilizando nossos Topos.
+
+Utilize exatamente essas imagens.
+
+Não gerar imagens.
+
+Não utilizar placeholders.
+
+A galeria deve ocupar praticamente toda a largura da página.
+
+As fotos devem ficar lado a lado.
+
+Grandes.
+
+Com excelente qualidade.
+
+========================================================
+6. CARROSSEL
+========================================================
+
+Transforme essa seção em um carrossel horizontal contínuo.
+
+As imagens devem deslizar lentamente da direita para a esquerda.
+
+Movimento extremamente suave.
+
+Sem travamentos.
+
+Quando chegar ao final:
+
+Continuar infinitamente.
+
+Loop infinito.
+
+========================================================
+7. ESTILO DAS FOTOS
+========================================================
+
+As fotos devem possuir:
+
+• bordas arredondadas (16px)
+
+• mesma altura
+
+• mesma proporção
+
+• excelente resolução
+
+• pequeno espaçamento entre elas
+
+• sombra extremamente suave
+
+Nenhuma imagem pode ser cortada de maneira que esconda o topo do bolo.
+
+Priorize mostrar o bolo inteiro.
+
+========================================================
+8. HOVER
+========================================================
+
+No Desktop:
+
+Ao passar o mouse:
+
+A imagem aumenta aproximadamente 3%.
+
+Sombra aumenta levemente.
+
+Movimento suave.
+
+========================================================
+9. MOBILE
+========================================================
+
+No celular:
+
+Continuar como carrossel horizontal.
+
+As imagens devem ocupar aproximadamente 80% da largura da tela.
+
+A usuária pode deslizar com o dedo naturalmente.
+
+O movimento automático deve continuar funcionando.
+
+Não cortar as imagens.
+
+========================================================
+10. OBJETIVO
+========================================================
+
+Essa seção deve transmitir imediatamente a sensação de:
+
+"Esses são trabalhos reais feitos utilizando o Kit."
+
+Ela deve funcionar como uma prova social visual.
+
+A visitante precisa imaginar que também conseguirá produzir trabalhos nesse mesmo nível.
+
+A aparência deve ser extremamente elegante, organizada e inspiradora, sem parecer um catálogo bagunçado.

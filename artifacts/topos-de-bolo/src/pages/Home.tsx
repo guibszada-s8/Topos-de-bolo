@@ -23,6 +23,44 @@ import canvaLogo from '@assets/canva-logo.png';
 import avatar1 from '@assets/generated_images/avatar-1_2.jpg';
 import avatar2 from '@assets/generated_images/avatar-2_2.jpg';
 import avatar3 from '@assets/generated_images/avatar-3_2.jpg';
+import gallery1 from '@assets/gallery-1.png';
+import gallery2 from '@assets/gallery-2.png';
+import gallery3 from '@assets/gallery-3.png';
+import gallery4 from '@assets/gallery-4.png';
+
+/* ─── Gallery Carousel ─── */
+const GALLERY_CSS = `
+@keyframes gallery-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+.gallery-track { animation: gallery-scroll 26s linear infinite; }
+.gallery-track:hover { animation-play-state: paused; }
+`;
+function GalleryCarousel() {
+  const doubled = [...galleryImages, ...galleryImages];
+  return (
+    <div className="relative overflow-hidden w-full select-none">
+      <style>{GALLERY_CSS}</style>
+      <div className="gallery-track flex gap-3">
+        {doubled.map((img, i) => (
+          <div
+            key={i}
+            className="shrink-0 overflow-hidden rounded-2xl shadow-[0_4px_18px_rgba(0,0,0,0.10)] hover:scale-[1.03] hover:shadow-[0_8px_30px_rgba(0,0,0,0.16)] transition-all duration-300 cursor-pointer"
+            style={{ width: 'clamp(260px, 36vw, 400px)', height: 'clamp(260px, 36vw, 400px)' }}
+          >
+            <img
+              src={img.src}
+              alt={img.alt}
+              className="w-full h-full object-cover"
+              draggable={false}
+            />
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
 
 /* ─── CountUp component ─── */
 function CountUp({ target, duration = 1200 }: { target: number; duration?: number }) {
@@ -76,9 +114,16 @@ const painPoints = [
 ];
 
 const earningRows = [
-  { label: 'Iniciante',     qty: 20,  price: 15, total: 300  },
-  { label: 'Intermediário', qty: 60,  price: 18, total: 1080 },
-  { label: 'Avançado',      qty: 150, price: 20, total: 3000 },
+  { label: 'Iniciante',     color: '#F9A8D4', qty: 20,  price: 15, total: 300  },
+  { label: 'Intermediário', color: '#F472B6', qty: 60,  price: 18, total: 1080 },
+  { label: 'Avançado',      color: '#EC4899', qty: 150, price: 20, total: 3000 },
+];
+
+const galleryImages = [
+  { src: gallery1, alt: 'Topo Dia dos Pais – Carlos' },
+  { src: gallery2, alt: 'Topo Barbie – Carolina 10 anos' },
+  { src: gallery3, alt: 'Topo Pokémon – Lorenzo 10 anos' },
+  { src: gallery4, alt: 'Topo Flamengo – Gabriel' },
 ];
 
 const testimonials = [
@@ -321,14 +366,20 @@ export default function Home() {
             ))}
           </motion.div>
 
-          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}>
-            <div className="rounded-2xl bg-gradient-to-r from-[#C084FC] to-[#EC4899] p-7 md:p-9 text-center shadow-lg">
-              <h3 className="text-xl md:text-3xl font-bold text-white tracking-tight">
-                Foi pensando nisso que criamos o Kit com +1000 Topos de Bolo.
-              </h3>
-            </div>
-          </motion.div>
         </div>
+      </section>
+
+      {/* ── 3b. GALLERY ── */}
+      <section className="py-10 lg:py-16 overflow-hidden">
+        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="text-center mb-8 px-4">
+          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900 mb-3">
+            Veja alguns trabalhos feitos com nossos Topos
+          </h2>
+          <p className="text-base text-gray-500 max-w-2xl mx-auto">
+            Alguns dos nossos clientes já utilizando o Kit para criar trabalhos incríveis.
+          </p>
+        </motion.div>
+        <GalleryCarousel />
       </section>
 
       {/* ── 4. EARNINGS TABLE ── */}
@@ -340,9 +391,6 @@ export default function Home() {
           </h2>
           <p className="text-base text-gray-500 max-w-2xl mx-auto">
             Com poucos pedidos por mês você já consegue recuperar o investimento e ainda gerar uma excelente renda extra.
-          </p>
-          <p className="text-xs text-gray-400 mt-2 max-w-xl mx-auto">
-            Os valores abaixo são apenas exemplos ilustrativos para demonstrar o potencial de faturamento.
           </p>
         </motion.div>
 
@@ -363,7 +411,7 @@ export default function Home() {
               key={i}
               className={`grid grid-cols-4 items-center px-10 py-8 ${i < earningRows.length - 1 ? 'border-b border-gray-100' : ''} hover:bg-gray-50/60 transition-colors duration-200`}
             >
-              <span className="text-base font-bold text-gray-800 tracking-tight">{row.label}</span>
+              <span className="text-base font-bold tracking-tight uppercase" style={{ color: row.color }}>{row.label}</span>
               <span className="text-base text-gray-500">{row.qty} topos</span>
               <span className="text-base text-gray-500">R${row.price}</span>
               <span className="text-2xl font-extrabold tabular-nums" style={{ color: '#EC4899' }}>
@@ -383,7 +431,7 @@ export default function Home() {
               key={i} variants={fadeUp}
               className={`px-5 py-5 ${i < earningRows.length - 1 ? 'border-b border-gray-100' : ''}`}
             >
-              <p className="text-[10px] font-bold uppercase tracking-widest text-gray-400 mb-2">{row.label}</p>
+              <p className="text-[10px] font-bold uppercase tracking-widest mb-2" style={{ color: row.color }}>{row.label}</p>
               <p className="text-sm text-gray-500 mb-2">
                 {row.qty} Topos/mês &nbsp;·&nbsp; Preço médio: R${row.price}
               </p>
