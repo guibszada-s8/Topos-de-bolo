@@ -1,0 +1,183 @@
+Faça os seguintes ajustes de copy e estrutura em toda a Landing Page.
+
+========================================================
+1. ALTERAR O TEXTO DA SEÇÃO DE FATURAMENTO
+========================================================
+
+Substitua completamente o texto:
+
+"Com poucos pedidos por mês você já consegue recuperar o investimento e ainda gerar uma excelente renda extra."
+
+por:
+
+"Com poucos pedidos por mês você consegue gerar uma excelente renda extra."
+
+Não adicione nenhuma outra frase.
+
+Quero uma copy mais direta, mais forte e mais objetiva.
+
+========================================================
+2. REMOVER O TEXTO ABAIXO DA TABELA
+========================================================
+
+Remova completamente o texto:
+
+"Os valores abaixo são apenas exemplos ilustrativos para demonstrar o potencial de faturamento."
+
+Não substitua por outro texto.
+
+A seção deve ficar mais limpa.
+
+========================================================
+3. DESTACAR OS NÍVEIS
+========================================================
+
+Os títulos:
+
+INICIANTE
+
+INTERMEDIÁRIO
+
+AVANÇADO
+
+devem receber cores diferentes para transmitir evolução.
+
+Utilize a seguinte hierarquia:
+
+INICIANTE
+
+Rosa Claro
+
+INTERMEDIÁRIO
+
+Rosa Médio
+
+AVANÇADO
+
+Rosa Forte (cor principal da identidade visual)
+
+Não utilize emojis.
+
+Não utilize ícones.
+
+Quero um visual elegante e profissional.
+
+========================================================
+4. ATUALIZAR A QUANTIDADE DE TOPOS
+========================================================
+
+Em TODA a Landing Page procure qualquer texto contendo:
+
++1000 Topos
+
+1000 Topos
+
++1000 Modelos
+
+1000 Modelos
+
+ou qualquer outra referência semelhante.
+
+Troque tudo por:
+
++3000 Topos de Bolo
+
+ou
+
++3000 Modelos
+
+(de acordo com o contexto).
+
+Revise TODA a Landing.
+
+Não deixe nenhuma referência antiga.
+
+========================================================
+5. DESTAQUE O NÚMERO
+========================================================
+
+Sempre que aparecer:
+
++3000
+
+deixe apenas esse número destacado.
+
+Cor:
+
+Rosa principal.
+
+Fonte:
+
+Bold.
+
+Maior que o restante da frase.
+
+O restante permanece na cor normal.
+
+========================================================
+6. ALTERAR O PLANO PREMIUM
+========================================================
+
+No Plano Premium (R$24,90), remova completamente o benefício:
+
+"Manual Completo: Como Faturar com Topos de Bolo"
+
+Não deixe nenhum espaço vazio após remover.
+
+========================================================
+7. ADICIONAR NOVOS BENEFÍCIOS
+========================================================
+
+No lugar do Manual, adicione dois benefícios muito mais atrativos para aumentar a percepção de valor.
+
+Adicionar:
+
+✔ Novos Modelos Atualizados Frequentemente
+
+✔ Organização por Categorias para Encontrar Tudo em Segundos
+
+Esses benefícios devem seguir exatamente o mesmo padrão visual dos demais itens.
+
+Não utilizar caixas diferentes.
+
+Não utilizar destaque especial.
+
+Apenas integrar naturalmente à lista.
+
+========================================================
+8. REVISÃO DA LISTA DE BENEFÍCIOS
+========================================================
+
+Organize a lista para que fique visualmente equilibrada.
+
+Todos os itens devem possuir:
+
+• mesmo espaçamento;
+
+• mesma altura;
+
+• mesmo alinhamento;
+
+• mesma tipografia.
+
+Nenhum item pode quebrar linha de maneira estranha.
+
+========================================================
+9. REVISÃO FINAL
+========================================================
+
+Faça uma revisão completa em toda a Landing.
+
+Verifique se:
+
+✓ não existe mais nenhuma referência a "+1000";
+
+✓ o Plano Premium está atualizado;
+
+✓ os novos benefícios aparecem corretamente;
+
+✓ toda a copy está consistente;
+
+✓ nenhuma informação antiga ficou esquecida.
+
+O resultado deve transmitir ainda mais valor para o produto e aumentar a percepção de que o Plano Premium entrega muito mais do que custa.

@@ -218,7 +218,7 @@ export default function Home() {
               className="font-extrabold overflow-hidden"
             >
               <span className="block whitespace-nowrap" style={{ fontSize: 'clamp(22px, 4vw, 44px)' }}>
-                <span style={{ background: 'linear-gradient(to right,#EC4899,#7C3AED)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>+1000</span>
+                <span style={{ background: 'linear-gradient(to right,#EC4899,#7C3AED)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>+3000</span>
                 {' '}
                 <span style={{ color: '#7C3AED' }}>Topos de Bolo</span>
               </span>
@@ -282,7 +282,7 @@ export default function Home() {
                 <Deco />
                 <img
                   src={heroImage}
-                  alt="Kit +1000 Topos de Bolo"
+                  alt="Kit +3000 Topos de Bolo"
                   className="w-full h-auto rounded-2xl object-cover"
                   style={{
                     boxShadow: '0 20px 50px -8px rgba(236,72,153,0.30), 0 8px 20px -4px rgba(124,58,237,0.20)',
@@ -316,7 +316,7 @@ export default function Home() {
               <Deco />
               <img
                 src={heroImage}
-                alt="Kit +1000 Topos de Bolo"
+                alt="Kit +3000 Topos de Bolo"
                 className="w-full h-auto rounded-3xl object-contain"
                 style={{
                   boxShadow: '0 30px 70px -10px rgba(236,72,153,0.32), 0 10px 30px -5px rgba(124,58,237,0.22)',
@@ -333,7 +333,7 @@ export default function Home() {
               </div>
               {/* floating badge — top-right, inside padding zone */}
               <div className="absolute top-0 right-0 bg-gradient-to-br from-[#EC4899] to-[#7C3AED] text-white rounded-2xl px-3 py-2 shadow-lg text-center">
-                <p className="text-xs font-bold leading-none">+1000</p>
+                <p className="text-xs font-bold leading-none">+3000</p>
                 <p className="text-[10px] mt-0.5 opacity-90">modelos</p>
               </div>
             </motion.div>
@@ -390,7 +390,7 @@ export default function Home() {
             Quanto você pode faturar vendendo Topos de Bolo?
           </h2>
           <p className="text-base text-gray-500 max-w-2xl mx-auto">
-            Com poucos pedidos por mês você já consegue recuperar o investimento e ainda gerar uma excelente renda extra.
+            Com poucos pedidos por mês você consegue gerar uma excelente renda extra.
           </p>
         </motion.div>
 
@@ -503,19 +503,15 @@ export default function Home() {
                   <p className="text-xs text-gray-400 mt-0.5">Pagamento único</p>
                 </div>
                 <ul className="space-y-2.5 mb-3 flex-1">
-                  {['+1000 Topos de Bolo', 'Todos os temas', 'Atualizações', 'Alta resolução', 'Impressão ilimitada', 'Novos modelos exclusivos'].map((f, i) => (
-                    <li key={i} className="flex items-center gap-2.5 text-gray-800 text-sm font-medium">
-                      <Check className="w-4 h-4 text-[#7C3AED] shrink-0" /> {f}
+                  <li className="flex items-start gap-2.5 text-gray-800 text-sm font-medium">
+                    <Check className="w-4 h-4 text-[#7C3AED] shrink-0 mt-0.5" />
+                    <span><span className="text-[#EC4899] font-extrabold text-base">+3000</span> Topos de Bolo</span>
+                  </li>
+                  {['Todos os temas', 'Atualizações', 'Alta resolução', 'Impressão ilimitada', 'Novos modelos exclusivos', 'Novos Modelos Atualizados Frequentemente', 'Organização por Categorias para Encontrar Tudo em Segundos'].map((f, i) => (
+                    <li key={i} className="flex items-start gap-2.5 text-gray-800 text-sm font-medium">
+                      <Check className="w-4 h-4 text-[#7C3AED] shrink-0 mt-0.5" /> {f}
                     </li>
                   ))}
-                  {/* Bonus item */}
-                  <li className="flex items-start gap-2.5 bg-gradient-to-r from-[#FCE7F3] to-[#EDE9FE] rounded-xl p-3 border border-pink-100">
-                    <span className="text-base mt-0.5 shrink-0">📘</span>
-                    <div>
-                      <p className="text-gray-800 text-sm font-bold leading-snug">Manual Completo: Como Faturar com Topos de Bolo</p>
-                      <p className="text-gray-500 text-[11px] mt-1 leading-relaxed">Aprenda estratégias práticas para conseguir clientes, divulgar seu trabalho e começar a vender mesmo sem experiência.</p>
-                    </div>
-                  </li>
                 </ul>
                 <div className="mt-auto">
                   <div className="flex items-center justify-center gap-1.5 text-xs text-gray-400 mb-3">
