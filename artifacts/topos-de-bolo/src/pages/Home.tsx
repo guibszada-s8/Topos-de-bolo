@@ -41,10 +41,10 @@ const floatAnim = {
 
 /* ─── data ─── */
 const painPoints = [
-  { icon: LightbulbOff, text: 'Fica sem ideias para novos temas' },
-  { icon: Clock,        text: 'Demora horas criando um topo' },
+  { icon: LightbulbOff, text: 'Não sabe usar programas complicados de edição?' },
   { icon: TrendingUp,   text: 'Quer fazer uma renda extra trabalhando de casa?' },
-  { icon: Wallet,       text: 'Comprar artes separadas sai caro' },
+  { icon: Clock,        text: 'Perde muito tempo criando tudo do zero?' },
+  { icon: Star,         text: 'Gostaria de entregar trabalhos mais profissionais?' },
 ];
 
 const benefits = [
@@ -139,22 +139,22 @@ export default function Home() {
       </div>
 
       {/* ── 2. HERO ── */}
-      <section className="pt-8 pb-10 px-4 sm:px-6 lg:px-10 max-w-7xl mx-auto">
-        <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
+      <section className="pt-8 pb-10 lg:pt-12 lg:pb-14 px-4 sm:px-6 lg:px-12 max-w-[1400px] mx-auto overflow-hidden">
+        <div className="flex flex-col lg:grid lg:grid-cols-[45%_55%] items-center gap-8 lg:gap-10">
 
           {/* LEFT — copy */}
-          <div className="flex-1 text-center lg:text-left">
+          <div className="w-full text-center lg:text-left">
             <motion.h1
               initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}
               style={{ lineHeight: 1.05, letterSpacing: '-2px', marginBottom: '16px' }}
               className="font-extrabold overflow-hidden"
             >
-              <span className="block whitespace-nowrap" style={{ fontSize: 'clamp(22px, 5.8vw, 58px)' }}>
+              <span className="block whitespace-nowrap" style={{ fontSize: 'clamp(22px, 4vw, 44px)' }}>
                 <span style={{ background: 'linear-gradient(to right,#EC4899,#7C3AED)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>+1000</span>
                 {' '}
                 <span style={{ color: '#7C3AED' }}>Topos de Bolo</span>
               </span>
-              <span className="block whitespace-nowrap" style={{ fontSize: 'clamp(22px, 5.8vw, 58px)' }}>
+              <span className="block whitespace-nowrap lg:whitespace-normal" style={{ fontSize: 'clamp(22px, 4vw, 44px)' }}>
                 <span style={{ color: '#1F2937' }}>Prontos para </span>
                 <span style={{ color: '#EC4899' }}>faturar muito</span>
               </span>
@@ -209,29 +209,30 @@ export default function Home() {
           {/* RIGHT — image (desktop only) */}
           <motion.div
             initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}
-            className="hidden lg:block flex-shrink-0 relative"
-            style={{ width: '45%', maxWidth: '560px' }}
+            className="hidden lg:block w-full relative"
+            style={{ paddingTop: '20px', paddingRight: '20px', paddingBottom: '20px', paddingLeft: '8px' }}
           >
             <motion.div animate={floatAnim.animate} className="relative">
               <Deco />
               <img
                 src={heroImage}
                 alt="Kit +1000 Topos de Bolo"
-                className="w-full h-auto rounded-3xl object-cover"
+                className="w-full h-auto rounded-3xl object-contain"
                 style={{
                   boxShadow: '0 30px 70px -10px rgba(236,72,153,0.32), 0 10px 30px -5px rgba(124,58,237,0.22)',
                   border: '4px solid rgba(252,231,243,0.9)',
                 }}
               />
-              {/* floating badge */}
-              <div className="absolute -bottom-4 -left-4 bg-white rounded-2xl px-4 py-2.5 shadow-lg flex items-center gap-2 border border-pink-50">
+              {/* floating badge — bottom-left, inside padding zone */}
+              <div className="absolute bottom-0 left-0 bg-white rounded-2xl px-4 py-2.5 shadow-lg flex items-center gap-2 border border-pink-50">
                 <span className="text-lg">🎉</span>
                 <div>
                   <p className="text-xs font-bold text-gray-800 leading-none">+2.500 clientes</p>
                   <p className="text-xs text-yellow-500 mt-0.5">★★★★★ 4.9</p>
                 </div>
               </div>
-              <div className="absolute -top-4 -right-4 bg-gradient-to-br from-[#EC4899] to-[#7C3AED] text-white rounded-2xl px-3 py-2 shadow-lg text-center">
+              {/* floating badge — top-right, inside padding zone */}
+              <div className="absolute top-0 right-0 bg-gradient-to-br from-[#EC4899] to-[#7C3AED] text-white rounded-2xl px-3 py-2 shadow-lg text-center">
                 <p className="text-xs font-bold leading-none">+1000</p>
                 <p className="text-[10px] mt-0.5 opacity-90">modelos</p>
               </div>
@@ -242,10 +243,10 @@ export default function Home() {
       </section>
 
       {/* ── 3. PAIN POINTS ── */}
-      <section className="py-10 bg-[#FAFAFA] px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto">
-          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="text-center mb-7">
-            <h2 className="text-2xl md:text-3xl font-bold text-gray-900">Você também passa por isso?</h2>
+      <section className="py-10 lg:py-16 bg-[#FAFAFA] px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1400px] mx-auto">
+          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="text-center mb-7 lg:mb-10">
+            <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900">Você também passa por isso?</h2>
           </motion.div>
 
           <motion.div
@@ -276,9 +277,9 @@ export default function Home() {
       </section>
 
       {/* ── 4. BENEFITS ── */}
-      <section className="py-10 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
-        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="text-center mb-7">
-          <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">Veja tudo que você recebe</h2>
+      <section className="py-10 lg:py-16 px-4 sm:px-6 lg:px-8 max-w-[1400px] mx-auto">
+        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="text-center mb-7 lg:mb-10">
+          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900 mb-2">Veja tudo que você recebe</h2>
           <p className="text-base text-gray-500">Mais de 1000 modelos profissionais prontos para imprimir.</p>
         </motion.div>
 
@@ -301,10 +302,10 @@ export default function Home() {
       </section>
 
       {/* ── 5. PRICING ── */}
-      <section id="oferta" ref={ofertaRef} className="py-10 bg-[#FAFAFA] px-4 sm:px-6 lg:px-8">
-        <div className="max-w-4xl mx-auto">
-          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="text-center mb-7">
-            <h2 className="text-2xl md:text-3xl font-bold text-gray-900">Escolha seu plano</h2>
+      <section id="oferta" ref={ofertaRef} className="py-10 lg:py-16 bg-[#FAFAFA] px-4 sm:px-6 lg:px-8">
+        <div className="max-w-5xl mx-auto">
+          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="text-center mb-7 lg:mb-10">
+            <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900">Escolha seu plano</h2>
           </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-stretch">
@@ -392,12 +393,12 @@ export default function Home() {
       </section>
 
       {/* ── 6. TESTIMONIALS ── */}
-      <section className="py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="text-center mb-7">
+      <section className="py-10 lg:py-16 px-4 sm:px-6 lg:px-8 max-w-[1400px] mx-auto">
+        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="text-center mb-7 lg:mb-10">
           <div className="inline-flex items-center gap-2 bg-yellow-50 text-yellow-700 px-4 py-1.5 rounded-full text-xs font-semibold mb-4">
             +2.500 clientes satisfeitos <span className="text-yellow-400">•</span> ★★★★★ 4.9
           </div>
-          <h2 className="text-2xl md:text-3xl font-bold text-gray-900">O que nossas clientes dizem</h2>
+          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900">O que nossas clientes dizem</h2>
         </motion.div>
 
         <motion.div
@@ -431,7 +432,7 @@ export default function Home() {
       </section>
 
       {/* ── 7. GUARANTEE ── */}
-      <section className="py-10 px-4 sm:px-6 lg:px-8">
+      <section className="py-10 lg:py-16 px-4 sm:px-6 lg:px-8">
         <motion.div
           initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}
           className="max-w-3xl mx-auto bg-gradient-to-br from-[#FCE7F3]/60 to-white p-8 md:p-12 rounded-3xl shadow-[0_6px_32px_rgb(0,0,0,0.05)] border border-pink-50 text-center"
@@ -450,8 +451,8 @@ export default function Home() {
       </section>
 
       {/* ── 8. FAQ ── */}
-      <section className="py-10 bg-[#FAFAFA] px-4 sm:px-6 lg:px-8">
-        <div className="max-w-3xl mx-auto">
+      <section className="py-10 lg:py-16 bg-[#FAFAFA] px-4 sm:px-6 lg:px-8">
+        <div className="max-w-4xl mx-auto">
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="text-center mb-6">
             <h2 className="text-2xl md:text-3xl font-bold text-gray-900">Perguntas Frequentes</h2>
           </motion.div>

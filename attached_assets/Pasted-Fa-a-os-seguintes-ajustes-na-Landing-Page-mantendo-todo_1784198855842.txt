@@ -1,0 +1,176 @@
+Faça os seguintes ajustes na Landing Page mantendo todo o restante exatamente como está.
+
+========================================================
+1. REORGANIZAR A SEÇÃO "VOCÊ TAMBÉM PASSA POR ISSO?"
+========================================================
+
+Altere apenas a ordem dos cards.
+
+A caixa:
+
+💰 "Quer fazer uma renda extra de casa?"
+
+deve passar para a SEGUNDA posição.
+
+A nova ordem deve ser:
+
+1️⃣ Não sabe usar programas complicados de edição?
+
+2️⃣ 💰 Quer fazer uma renda extra de casa?
+
+3️⃣ Perde muito tempo criando tudo do zero?
+
+4️⃣ Gostaria de entregar trabalhos mais profissionais?
+
+Não altere o layout da seção.
+
+Apenas reorganize a ordem dos cards.
+
+========================================================
+2. OTIMIZAÇÃO COMPLETA PARA DESKTOP
+========================================================
+
+A Landing atualmente está otimizada para celular, porém no Desktop vários elementos estão sendo cortados ou mal distribuídos.
+
+Faça uma revisão completa da versão Desktop (a partir de 1024px).
+
+Objetivo:
+
+Aproveitar melhor a largura da tela SEM alterar a experiência do Mobile.
+
+========================================================
+3. HERO
+========================================================
+
+A imagem principal da Hero está sendo cortada.
+
+Corrija isso.
+
+Ela deve aparecer completamente visível.
+
+Nunca cortar:
+
+• topo da imagem
+• laterais
+• parte inferior
+
+A imagem deve permanecer inteira dentro da área visível.
+
+Se necessário:
+
+• aumente a altura da Hero;
+• ajuste a largura destinada à imagem;
+• reduza levemente o tamanho da imagem;
+• utilize object-fit: contain em vez de cover, quando fizer sentido.
+
+A imagem deve ser o principal destaque visual da primeira dobra.
+
+========================================================
+4. LAYOUT DA HERO
+========================================================
+
+No Desktop:
+
+Lado esquerdo:
+
+• Headline
+• Subheadline
+• Benefícios
+• Botão
+
+Lado direito:
+
+Imagem principal
+
+A distribuição deve ficar aproximadamente:
+
+45% conteúdo
+
+55% imagem
+
+Sem sobreposição.
+
+Sem cortes.
+
+Sem elementos saindo da tela.
+
+========================================================
+5. ESPAÇAMENTOS DO DESKTOP
+========================================================
+
+Revise todas as seções na versão Desktop.
+
+Aproveite melhor telas grandes.
+
+Evite:
+
+• blocos muito estreitos;
+• imagens pequenas demais;
+• excesso de espaço vazio nas laterais;
+• textos comprimidos.
+
+A Landing deve preencher a tela de forma elegante.
+
+========================================================
+6. CONTAINERS
+========================================================
+
+Aumente a largura máxima dos containers.
+
+Atualmente o conteúdo parece muito estreito.
+
+Utilize uma largura máxima entre 1280px e 1440px.
+
+Centralize todos os blocos.
+
+========================================================
+7. IMAGENS
+========================================================
+
+Todas as imagens devem ser verificadas.
+
+Nenhuma imagem pode:
+
+• ser cortada;
+• deformada;
+• perder qualidade;
+• sair da tela.
+
+Utilize dimensionamento responsivo para cada breakpoint.
+
+========================================================
+8. RESPONSIVIDADE
+========================================================
+
+IMPORTANTE:
+
+Essas alterações NÃO podem alterar a versão Mobile.
+
+A experiência atual no celular deve permanecer exatamente igual.
+
+Crie ajustes específicos utilizando breakpoints para Desktop.
+
+========================================================
+9. REVISÃO FINAL
+========================================================
+
+Faça uma revisão completa da Landing em:
+
+• Desktop
+• Notebook
+• Tablet
+• Mobile
+
+Verifique se:
+
+✓ nenhuma imagem está cortada;
+
+✓ nenhum texto ultrapassa caixas;
+
+✓ nenhum botão quebra linha;
+
+✓ todo o conteúdo está perfeitamente alinhado;
+
+✓ Desktop e Mobile possuem layouts independentes e totalmente otimizados.
+
+O objetivo é que a Landing pareça profissional em qualquer resolução, sem sacrificar a excelente experiência no celular.
