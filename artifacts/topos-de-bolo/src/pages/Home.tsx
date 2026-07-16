@@ -168,48 +168,45 @@ export default function Home() {
             </motion.h1>
 
             {/* benefits mini-list + Canva trust badge */}
-            <div className="mb-5 flex flex-col sm:flex-row sm:items-center sm:gap-6 justify-center lg:justify-start gap-4">
+            <div className="mb-4 flex flex-col items-center lg:flex-row lg:items-center lg:justify-start gap-4">
               {/* checklist */}
               <motion.ul
                 initial="hidden" whileInView="visible" viewport={{ once: true }} variants={stagger}
-                className="flex flex-col sm:flex-row sm:flex-wrap gap-x-6 gap-y-1.5 justify-center lg:justify-start text-sm font-medium text-gray-700"
+                className="flex flex-col gap-y-1 text-[13px] font-medium text-gray-700 text-center lg:text-left"
               >
-                {['Acesso imediato', 'Download automático', 'Alta qualidade', 'Impressão ilimitada'].map((t) => (
-                  <motion.li key={t} variants={fadeUp} className="flex items-center gap-1.5">
-                    <Check className="w-4 h-4 text-[#EC4899] shrink-0" /> {t}
+                {[
+                  'Temas infantis, adultos e especiais',
+                  'Acesso pelo celular ou computador',
+                  'Personalize em minutos',
+                  'Suporte humanizado',
+                ].map((t) => (
+                  <motion.li key={t} variants={fadeUp} className="flex items-center justify-center lg:justify-start gap-1.5">
+                    <Check className="w-3.5 h-3.5 text-[#EC4899] shrink-0" /> {t}
                   </motion.li>
                 ))}
               </motion.ul>
 
-              {/* Canva trust badge */}
+              {/* Canva trust badge — no card, no background, transparent PNG */}
               <motion.div
-                initial={{ opacity: 0, y: 16 }}
+                initial={{ opacity: 0, y: 12 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.55, ease: 'easeOut', delay: 0.35 }}
-                className="flex justify-center lg:justify-start shrink-0"
+                transition={{ duration: 0.5, ease: 'easeOut', delay: 0.3 }}
+                className="flex justify-center lg:justify-start lg:pl-3 shrink-0"
               >
-                <motion.div animate={canvaFloat.animate}>
-                  <div
-                    className="flex flex-col items-center gap-2 bg-white px-5 py-4 select-none"
-                    style={{
-                      borderRadius: '16px',
-                      boxShadow: '0 2px 12px 0 rgba(124,58,237,0.08), 0 1px 4px 0 rgba(0,0,0,0.06)',
-                    }}
+                <motion.div animate={canvaFloat.animate} className="flex flex-col items-center gap-1 select-none">
+                  <span
+                    className="text-[9px] font-semibold tracking-[0.13em] uppercase"
+                    style={{ color: '#EC4899', fontFamily: 'Inter, sans-serif' }}
                   >
-                    <span
-                      className="text-[10px] font-semibold tracking-widest uppercase"
-                      style={{ color: '#EC4899', fontFamily: 'Inter, sans-serif', letterSpacing: '0.12em' }}
-                    >
-                      ✨ FÁCIL DE EDITAR
-                    </span>
-                    <img
-                      src={canvaLogo}
-                      alt="Canva"
-                      className="w-12 h-12 object-contain"
-                      draggable={false}
-                    />
-                  </div>
+                    FÁCIL DE EDITAR
+                  </span>
+                  <img
+                    src={canvaLogo}
+                    alt="Canva"
+                    className="w-10 h-10 object-contain"
+                    draggable={false}
+                  />
                 </motion.div>
               </motion.div>
             </div>

@@ -1,0 +1,166 @@
+Faça os seguintes ajustes na Hero da Landing Page mantendo todo o restante exatamente como está.
+
+========================================================
+1. POSICIONAMENTO DO CANVA
+========================================================
+
+Vou fornecer o logo oficial do Canva em PNG.
+
+Utilize exatamente essa imagem.
+
+IMPORTANTE:
+
+• NÃO coloque o logo dentro de um card branco.
+• NÃO coloque fundo branco.
+• NÃO coloque moldura.
+• NÃO coloque borda.
+• NÃO coloque sombra.
+
+O logo deve aparecer em PNG com fundo transparente, exatamente como foi enviado.
+
+========================================================
+2. POSIÇÃO
+========================================================
+
+O logo do Canva NÃO deve ficar abaixo da lista de benefícios.
+
+Ele deve ficar AO LADO da lista.
+
+Estrutura desejada:
+
+------------------------------------------------
+
+✓ Temas infantis, adultos e especiais
+
+✓ Acesso pelo celular ou computador
+
+✓ Personalize em minutos
+
+✓ Suporte humanizado
+
+                    FÁCIL DE EDITAR
+
+                      [LOGO CANVA]
+
+------------------------------------------------
+
+Ou seja:
+
+A lista fica na esquerda.
+
+O Canva fica imediatamente ao lado direito.
+
+Os dois fazem parte do mesmo bloco visual.
+
+Se necessário:
+
+• diminua levemente o tamanho da fonte da lista;
+• diminua os espaçamentos;
+• diminua o tamanho do logo.
+
+O importante é que tudo caiba perfeitamente na Hero sem aumentar sua altura.
+
+========================================================
+3. TEXTO
+========================================================
+
+Acima do logo escreva apenas:
+
+FÁCIL DE EDITAR
+
+Sem emoji.
+
+Sem ícones.
+
+Sem efeitos exagerados.
+
+Fonte:
+
+SemiBold
+
+Maiúscula
+
+Cor rosa da identidade visual.
+
+========================================================
+4. BENEFÍCIOS
+========================================================
+
+Remova completamente os benefícios atuais.
+
+Substitua por exatamente estes quatro:
+
+✓ Temas infantis, adultos e especiais
+
+✓ Acesso pelo celular ou computador
+
+✓ Personalize em minutos
+
+✓ Suporte humanizado
+
+Não altere a ordem.
+
+========================================================
+5. OTIMIZAÇÃO DO ESPAÇO
+========================================================
+
+Otimize toda essa área.
+
+Ela está ocupando espaço demais.
+
+Reduza:
+
+• margens;
+• paddings;
+• distância entre benefícios;
+• distância entre o Canva e a lista.
+
+Tudo deve parecer um único bloco compacto e organizado.
+
+========================================================
+6. RESPONSIVIDADE
+========================================================
+
+Desktop:
+
+Lista à esquerda.
+
+Logo do Canva à direita.
+
+Tudo alinhado verticalmente.
+
+Mobile:
+
+A lista continua primeiro.
+
+Logo do Canva logo abaixo da lista.
+
+Centralizado.
+
+Sem criar muito espaço vertical.
+
+========================================================
+7. ESTILO
+========================================================
+
+O Canva deve parecer um selo de facilidade.
+
+Não quero que ele chame mais atenção que a imagem principal.
+
+Ele serve apenas para reforçar visualmente que o produto pode ser editado facilmente no Canva.
+
+========================================================
+8. REVISÃO FINAL
+========================================================
+
+Revise a Hero inteira.
+
+Verifique se:
+
+• nada ficou desalinhado;
+• o Canva não ficou grande demais;
+• o texto "FÁCIL DE EDITAR" está perfeitamente alinhado;
+• os benefícios cabem sem quebrar linhas;
+• a Hero continua limpa e elegante.
+
+O resultado deve transmitir organização, simplicidade e facilidade de uso, sem aumentar a altura da primeira dobra.
