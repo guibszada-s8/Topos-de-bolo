@@ -1,0 +1,185 @@
+Faça uma revisão completa da seção de faturamento.
+
+O objetivo é deixá-la muito mais limpa, profissional e otimizada para celulares.
+
+========================================================
+1. REMOVER OS CARDS
+========================================================
+
+Remova completamente os cards individuais da versão Mobile.
+
+NÃO quero cada cenário dentro de uma caixa.
+
+NÃO quero sombras.
+
+NÃO quero bordas grossas.
+
+NÃO quero vários blocos separados.
+
+Quero uma aparência muito mais limpa.
+
+========================================================
+2. REMOVER A CAIXA FINAL
+========================================================
+
+Remova completamente a caixa:
+
+"Imagine se você vender apenas 1 topo por dia..."
+
+Remova também:
+
+• ícone da lâmpada
+• fundo destacado
+• qualquer texto relacionado
+
+A seção deve terminar logo após a tabela.
+
+========================================================
+3. REMOVER EMOJIS
+========================================================
+
+Remova todos os emojis.
+
+Não utilize:
+
+🌱
+
+🚀
+
+🏆
+
+💡
+
+ou qualquer outro.
+
+Deixe um visual mais elegante.
+
+========================================================
+4. MOBILE
+========================================================
+
+No celular, transforme a tabela em um formato extremamente limpo.
+
+Exemplo:
+
+--------------------------------
+
+INICIANTE
+
+20 Topos/mês
+
+Preço médio: R$15
+
+Faturamento estimado:
+
+R$300/mês
+
+--------------------------------
+
+INTERMEDIÁRIO
+
+60 Topos/mês
+
+Preço médio: R$18
+
+Faturamento estimado:
+
+R$1.080/mês
+
+--------------------------------
+
+AVANÇADO
+
+150 Topos/mês
+
+Preço médio: R$20
+
+Faturamento estimado:
+
+R$3.000/mês
+
+--------------------------------
+
+Separar apenas com uma linha horizontal fina.
+
+Nada de caixas.
+
+Nada de sombras.
+
+Nada de fundos coloridos.
+
+========================================================
+5. DESKTOP
+========================================================
+
+No Desktop mantenha a tabela tradicional.
+
+Porém:
+
+• aumente o espaçamento entre linhas;
+• deixe os títulos mais elegantes;
+• alinhe todos os valores;
+• destaque apenas a coluna "Faturamento Estimado" usando a cor rosa da identidade visual.
+
+Nada mais deve chamar atenção.
+
+========================================================
+6. CORRIGIR BUGS RESPONSIVOS
+========================================================
+
+Revise toda a Landing no Mobile.
+
+Existem palavras ultrapassando caixas e quebrando o layout.
+
+Corrija todos esses problemas.
+
+Verifique especialmente:
+
+• títulos;
+• botões;
+• tabela;
+• benefícios;
+• FAQ;
+• cards;
+• planos;
+• depoimentos.
+
+Nenhuma palavra pode ficar cortada.
+
+Nenhum texto pode ultrapassar seu container.
+
+Nenhum botão pode quebrar de forma estranha.
+
+========================================================
+7. ESPAÇAMENTOS
+========================================================
+
+Otimize toda a versão Mobile.
+
+Existem muitos espaços mal distribuídos.
+
+Reduza:
+
+• margens excessivas;
+• paddings grandes;
+• alturas desnecessárias.
+
+A Landing deve parecer compacta, organizada e agradável de navegar.
+
+========================================================
+8. OBJETIVO
+========================================================
+
+Essa seção deve parecer uma continuação natural da Landing.
+
+Ela deve transmitir profissionalismo e percepção de valor.
+
+Menos efeitos.
+
+Mais organização.
+
+Mais clareza.
+
+Mais elegância.
+
+A aparência final deve lembrar uma tabela moderna de um grande e-commerce, e não um conjunto de cards ou uma planilha comum.

@@ -76,9 +76,9 @@ const painPoints = [
 ];
 
 const earningRows = [
-  { emoji: '🌱', label: 'Iniciante',    qty: 20,  price: 15, total: 300  },
-  { emoji: '🚀', label: 'Intermediário', qty: 60,  price: 18, total: 1080 },
-  { emoji: '🏆', label: 'Avançado',     qty: 150, price: 20, total: 3000 },
+  { label: 'Iniciante',     qty: 20,  price: 15, total: 300  },
+  { label: 'Intermediário', qty: 60,  price: 18, total: 1080 },
+  { label: 'Avançado',      qty: 150, price: 20, total: 3000 },
 ];
 
 const testimonials = [
@@ -311,7 +311,7 @@ export default function Home() {
             {painPoints.map((point, i) => (
               <motion.div
                 key={i} variants={fadeUp}
-                className="bg-white p-7 rounded-2xl shadow-[0_4px_20px_rgb(0,0,0,0.05)] hover:shadow-[0_6px_28px_rgba(236,72,153,0.12)] transition-all duration-300 hover:scale-[1.02] flex items-center gap-4 h-full"
+                className="bg-white p-5 sm:p-7 rounded-2xl shadow-[0_4px_20px_rgb(0,0,0,0.05)] hover:shadow-[0_6px_28px_rgba(236,72,153,0.12)] transition-all duration-300 hover:scale-[1.02] flex items-center gap-3 sm:gap-4 h-full"
               >
                 <div className="w-14 h-14 rounded-2xl bg-pink-50 flex items-center justify-center flex-shrink-0 text-[#EC4899]">
                   <point.icon className="w-6 h-6" />
@@ -349,78 +349,50 @@ export default function Home() {
         {/* ── DESKTOP TABLE (md+) ── */}
         <motion.div
           initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}
-          className="hidden md:block bg-white rounded-3xl shadow-[0_4px_28px_rgba(0,0,0,0.06)] overflow-hidden"
+          className="hidden md:block bg-white rounded-3xl shadow-[0_4px_28px_rgba(0,0,0,0.05)] overflow-hidden border border-gray-100"
         >
           {/* header */}
-          <div className="grid grid-cols-4 bg-pink-50 px-8 py-4">
+          <div className="grid grid-cols-4 bg-gray-50 px-10 py-4 border-b border-gray-100">
             {['Cenário', 'Topos vendidos/mês', 'Preço médio', 'Faturamento estimado'].map((h) => (
-              <span key={h} className="text-xs font-semibold uppercase tracking-wider text-[#EC4899]">{h}</span>
+              <span key={h} className="text-[11px] font-semibold uppercase tracking-widest text-gray-400">{h}</span>
             ))}
           </div>
           {/* rows */}
           {earningRows.map((row, i) => (
             <div
               key={i}
-              className={`grid grid-cols-4 items-center px-8 py-6 ${i < earningRows.length - 1 ? 'border-b border-gray-100' : ''} hover:bg-pink-50/30 transition-colors duration-200`}
+              className={`grid grid-cols-4 items-center px-10 py-8 ${i < earningRows.length - 1 ? 'border-b border-gray-100' : ''} hover:bg-gray-50/60 transition-colors duration-200`}
             >
-              <span className="text-base font-bold text-gray-800">
-                {row.emoji} {row.label}
-              </span>
-              <span className="text-base text-gray-600 font-medium">{row.qty} topos</span>
-              <span className="text-base text-gray-600 font-medium">R${row.price}</span>
-              <span className="text-2xl font-extrabold" style={{ color: '#EC4899' }}>
+              <span className="text-base font-bold text-gray-800 tracking-tight">{row.label}</span>
+              <span className="text-base text-gray-500">{row.qty} topos</span>
+              <span className="text-base text-gray-500">R${row.price}</span>
+              <span className="text-2xl font-extrabold tabular-nums" style={{ color: '#EC4899' }}>
                 R$<CountUp target={row.total} duration={1400} />/mês
               </span>
             </div>
           ))}
         </motion.div>
 
-        {/* ── MOBILE CARDS (< md) ── */}
+        {/* ── MOBILE CLEAN LIST (< md) ── */}
         <motion.div
           initial="hidden" whileInView="visible" viewport={{ once: true }} variants={stagger}
-          className="flex flex-col gap-4 md:hidden"
+          className="md:hidden bg-white rounded-2xl overflow-hidden border border-gray-100"
         >
           {earningRows.map((row, i) => (
             <motion.div
               key={i} variants={fadeUp}
-              className="bg-white rounded-2xl shadow-[0_4px_20px_rgba(0,0,0,0.06)] overflow-hidden"
+              className={`px-5 py-5 ${i < earningRows.length - 1 ? 'border-b border-gray-100' : ''}`}
             >
-              <div className="bg-pink-50 px-5 py-3">
-                <span className="text-base font-bold text-gray-800">{row.emoji} {row.label}</span>
-              </div>
-              <div className="px-5 py-4 flex flex-col gap-3">
-                <div className="flex justify-between items-center">
-                  <span className="text-xs font-semibold uppercase tracking-wide text-gray-400">Topos vendidos/mês</span>
-                  <span className="text-sm font-semibold text-gray-700">{row.qty} topos</span>
-                </div>
-                <div className="flex justify-between items-center">
-                  <span className="text-xs font-semibold uppercase tracking-wide text-gray-400">Preço médio</span>
-                  <span className="text-sm font-semibold text-gray-700">R${row.price}</span>
-                </div>
-                <div className="flex justify-between items-center border-t border-gray-100 pt-3">
-                  <span className="text-xs font-semibold uppercase tracking-wide text-gray-400">Faturamento estimado</span>
-                  <span className="text-xl font-extrabold" style={{ color: '#EC4899' }}>
-                    R$<CountUp target={row.total} duration={1400} />/mês
-                  </span>
-                </div>
-              </div>
+              <p className="text-[10px] font-bold uppercase tracking-widest text-gray-400 mb-2">{row.label}</p>
+              <p className="text-sm text-gray-500 mb-2">
+                {row.qty} Topos/mês &nbsp;·&nbsp; Preço médio: R${row.price}
+              </p>
+              <p className="text-[10px] uppercase tracking-widest text-gray-400 mb-0.5">Faturamento estimado</p>
+              <p className="text-2xl font-extrabold tabular-nums" style={{ color: '#EC4899' }}>
+                R$<CountUp target={row.total} duration={1400} />/mês
+              </p>
             </motion.div>
           ))}
-        </motion.div>
-
-        {/* callout box */}
-        <motion.div
-          initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}
-          className="mt-8"
-        >
-          <div className="rounded-2xl border border-pink-100 bg-gradient-to-r from-pink-50 to-purple-50 px-6 py-5 md:px-8 md:py-6">
-            <p className="text-base md:text-lg font-bold text-gray-800 mb-1">
-              💡 Imagine se você vender apenas 1 topo por dia...
-            </p>
-            <p className="text-sm md:text-base text-gray-600 leading-relaxed">
-              Com apenas um pequeno número de pedidos mensais, o investimento no Kit pode ser recuperado rapidamente, permitindo que você foque em aumentar sua carteira de clientes e expandir seu negócio.
-            </p>
-          </div>
         </motion.div>
       </section>
 
