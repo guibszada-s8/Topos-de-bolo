@@ -1,0 +1,123 @@
+Faça o seguinte ajuste na Hero da Landing Page.
+
+========================================================
+CANVA COMO ELEMENTO DE CONFIANÇA
+========================================================
+
+Vou fornecer a imagem oficial do logo do Canva.
+
+Utilize essa imagem.
+
+NÃO desenhe outro ícone.
+
+NÃO substitua por um ícone genérico.
+
+========================================================
+POSICIONAMENTO
+========================================================
+
+Na Hero existe a área onde aparecem os benefícios:
+
+✓ Acesso Imediato
+
+✓ Download Automático
+
+✓ Atualizações Gratuitas
+
+Posicione o logo oficial do Canva ao lado direito dessa lista de benefícios.
+
+O logo deve ficar perfeitamente alinhado verticalmente com a lista.
+
+Não pode competir visualmente com a imagem principal.
+
+Ele deve funcionar como um selo de confiança.
+
+========================================================
+TEXTO
+========================================================
+
+Acima do logo do Canva escreva:
+
+✨ FÁCIL DE EDITAR
+
+Utilize letras MAIÚSCULAS.
+
+Fonte sem serifa.
+
+Peso SemiBold.
+
+Cor rosa da identidade visual.
+
+A frase deve ficar centralizada acima do logo.
+
+Logo abaixo da frase vem o logo do Canva.
+
+Visual:
+
+✨ FÁCIL DE EDITAR
+
+[ LOGO OFICIAL DO CANVA ]
+
+========================================================
+ESTILO
+========================================================
+
+O logo deve ficar dentro de um pequeno card.
+
+Card branco.
+
+Bordas arredondadas (16px).
+
+Sombra extremamente suave.
+
+Padding interno de aproximadamente 16 a 20px.
+
+O objetivo é parecer um selo de qualidade.
+
+========================================================
+RESPONSIVIDADE
+========================================================
+
+Desktop:
+
+A lista de benefícios fica à esquerda.
+
+O card do Canva fica imediatamente ao lado direito.
+
+Os dois devem parecer parte do mesmo bloco.
+
+Mobile:
+
+O card do Canva deve aparecer logo abaixo da lista de benefícios.
+
+Centralizado.
+
+Com largura proporcional.
+
+Nunca ultrapassar a largura da tela.
+
+========================================================
+ANIMAÇÃO
+========================================================
+
+Quando a Hero carregar:
+
+Faça um Fade In suave.
+
+Depois um pequeno efeito "Float" muito discreto (2 ou 3 pixels).
+
+Nada chamativo.
+
+========================================================
+OBJETIVO
+========================================================
+
+Ao bater o olho, o visitante deve entender imediatamente que:
+
+✔ Não precisa instalar programas.
+
+✔ Não precisa saber Photoshop.
+
+✔ Basta editar no Canva de forma simples.
+
+O selo deve reforçar visualmente essa percepção de facilidade.

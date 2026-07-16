@@ -19,6 +19,7 @@ import {
 
 // Assets
 import heroImage from '@assets/Gemini_Generated_Image_83mhp683mhp683mh_1784129154125.png';
+import canvaLogo from '@assets/canva-logo.png';
 import avatar1 from '@assets/generated_images/avatar-1_2.jpg';
 import avatar2 from '@assets/generated_images/avatar-2_2.jpg';
 import avatar3 from '@assets/generated_images/avatar-3_2.jpg';
@@ -36,6 +37,12 @@ const floatAnim = {
   animate: {
     y: [0, -10, 0],
     transition: { duration: 5, repeat: Infinity, ease: 'easeInOut' },
+  },
+};
+const canvaFloat = {
+  animate: {
+    y: [0, -3, 0],
+    transition: { duration: 4, repeat: Infinity, ease: 'easeInOut', delay: 0.8 },
   },
 };
 
@@ -160,17 +167,52 @@ export default function Home() {
               </span>
             </motion.h1>
 
-            {/* benefits mini-list */}
-            <motion.ul
-              initial="hidden" whileInView="visible" viewport={{ once: true }} variants={stagger}
-              className="mb-5 flex flex-col sm:flex-row sm:flex-wrap gap-x-6 gap-y-1.5 justify-center lg:justify-start text-sm font-medium text-gray-700"
-            >
-              {['Acesso imediato', 'Download automático', 'Alta qualidade', 'Impressão ilimitada'].map((t) => (
-                <motion.li key={t} variants={fadeUp} className="flex items-center gap-1.5">
-                  <Check className="w-4 h-4 text-[#EC4899] shrink-0" /> {t}
-                </motion.li>
-              ))}
-            </motion.ul>
+            {/* benefits mini-list + Canva trust badge */}
+            <div className="mb-5 flex flex-col sm:flex-row sm:items-center sm:gap-6 justify-center lg:justify-start gap-4">
+              {/* checklist */}
+              <motion.ul
+                initial="hidden" whileInView="visible" viewport={{ once: true }} variants={stagger}
+                className="flex flex-col sm:flex-row sm:flex-wrap gap-x-6 gap-y-1.5 justify-center lg:justify-start text-sm font-medium text-gray-700"
+              >
+                {['Acesso imediato', 'Download automático', 'Alta qualidade', 'Impressão ilimitada'].map((t) => (
+                  <motion.li key={t} variants={fadeUp} className="flex items-center gap-1.5">
+                    <Check className="w-4 h-4 text-[#EC4899] shrink-0" /> {t}
+                  </motion.li>
+                ))}
+              </motion.ul>
+
+              {/* Canva trust badge */}
+              <motion.div
+                initial={{ opacity: 0, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.55, ease: 'easeOut', delay: 0.35 }}
+                className="flex justify-center lg:justify-start shrink-0"
+              >
+                <motion.div animate={canvaFloat.animate}>
+                  <div
+                    className="flex flex-col items-center gap-2 bg-white px-5 py-4 select-none"
+                    style={{
+                      borderRadius: '16px',
+                      boxShadow: '0 2px 12px 0 rgba(124,58,237,0.08), 0 1px 4px 0 rgba(0,0,0,0.06)',
+                    }}
+                  >
+                    <span
+                      className="text-[10px] font-semibold tracking-widest uppercase"
+                      style={{ color: '#EC4899', fontFamily: 'Inter, sans-serif', letterSpacing: '0.12em' }}
+                    >
+                      ✨ FÁCIL DE EDITAR
+                    </span>
+                    <img
+                      src={canvaLogo}
+                      alt="Canva"
+                      className="w-12 h-12 object-contain"
+                      draggable={false}
+                    />
+                  </div>
+                </motion.div>
+              </motion.div>
+            </div>
 
             {/* MOBILE: image goes here (between headline and button) */}
             <motion.div
