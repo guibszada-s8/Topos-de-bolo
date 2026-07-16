@@ -1,0 +1,225 @@
+Substitua completamente a seção atual "Veja tudo o que você recebe".
+
+Quero transformar essa área em uma seção de ALTO IMPACTO focada em mostrar o potencial de faturamento de quem utiliza o kit.
+
+Essa seção deve fazer a visitante pensar:
+
+"Se eu vender poucos topos por mês, já recupero o investimento."
+
+========================================================
+
+TÍTULO
+
+Quanto você pode faturar vendendo Topos de Bolo?
+
+========================================================
+
+SUBTÍTULO
+
+Com poucos pedidos por mês você já consegue recuperar o investimento e ainda gerar uma excelente renda extra.
+
+Os valores abaixo são apenas exemplos ilustrativos para demonstrar o potencial de faturamento.
+
+========================================================
+
+TABELA
+
+Crie uma tabela premium com quatro colunas.
+
+Cabeçalho:
+
+Cenário
+
+Topos vendidos/mês
+
+Preço médio
+
+Faturamento estimado
+
+Linhas:
+
+🌱 Iniciante
+
+20 Topos
+
+R$15
+
+R$300/mês
+
+-------------------------
+
+🚀 Intermediário
+
+60 Topos
+
+R$18
+
+R$1.080/mês
+
+-------------------------
+
+🏆 Avançado
+
+150 Topos
+
+R$20
+
+R$3.000/mês
+
+========================================================
+
+DESIGN
+
+A tabela NÃO deve parecer uma planilha.
+
+Quero aparência premium.
+
+Fundo branco.
+
+Cards extremamente limpos.
+
+Cabeçalho rosa claro.
+
+Linhas bem espaçadas.
+
+Bordas suaves.
+
+Cantos arredondados.
+
+Sombra extremamente discreta.
+
+Os valores de faturamento devem ser destacados.
+
+Utilize uma cor rosa mais forte apenas para:
+
+R$300
+
+R$1.080
+
+R$3.000
+
+Esses valores devem chamar atenção imediatamente.
+
+========================================================
+
+RESPONSIVIDADE
+
+Desktop:
+
+Mostrar como uma tabela elegante.
+
+Toda visível.
+
+Sem cortar conteúdo.
+
+Tablet:
+
+Reduzir espaçamentos.
+
+Continuar em formato de tabela.
+
+Mobile:
+
+NÃO utilizar tabela tradicional.
+
+Transforme automaticamente cada linha em um card.
+
+Exemplo:
+
+----------------------
+
+🌱 Iniciante
+
+20 Topos/mês
+
+Preço médio
+
+R$15
+
+Faturamento estimado
+
+R$300/mês
+
+----------------------
+
+Depois
+
+🚀 Intermediário
+
+...
+
+Depois
+
+🏆 Avançado
+
+...
+
+Cada card deve possuir:
+
+Bordas arredondadas.
+
+Sombra leve.
+
+Muito espaço interno.
+
+Largura de 100%.
+
+Nunca deixar a tabela espremida no celular.
+
+========================================================
+
+ABAIXO DA TABELA
+
+Adicionar uma caixa de destaque.
+
+Título:
+
+💡 Imagine se você vender apenas 1 topo por dia...
+
+Texto:
+
+Com apenas um pequeno número de pedidos mensais, o investimento no Kit pode ser recuperado rapidamente, permitindo que você foque em aumentar sua carteira de clientes e expandir seu negócio.
+
+Essa mensagem deve reforçar a percepção de valor sem fazer promessas de ganhos garantidos.
+
+========================================================
+
+ANIMAÇÕES
+
+Ao entrar na tela:
+
+Fade Up.
+
+Os valores de faturamento aparecem com animação crescente.
+
+Exemplo:
+
+0
+
+↓
+
+300
+
+0
+
+↓
+
+1080
+
+0
+
+↓
+
+3000
+
+========================================================
+
+OBJETIVO
+
+Essa seção deve gerar uma percepção imediata de oportunidade.
+
+O visitante deve pensar:
+
+"Se eu vender poucos topos por mês, esse kit praticamente se paga."
+
+A aparência precisa ser premium tanto no Desktop quanto no Mobile, com excelente legibilidade e sem nenhum elemento cortado.

@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { motion, useInView } from 'framer-motion';
 import { useEffect, useRef, useState } from 'react';
 import {
   Check,
@@ -23,6 +23,27 @@ import canvaLogo from '@assets/canva-logo.png';
 import avatar1 from '@assets/generated_images/avatar-1_2.jpg';
 import avatar2 from '@assets/generated_images/avatar-2_2.jpg';
 import avatar3 from '@assets/generated_images/avatar-3_2.jpg';
+
+/* ─── CountUp component ─── */
+function CountUp({ target, duration = 1200 }: { target: number; duration?: number }) {
+  const ref = useRef<HTMLSpanElement>(null);
+  const inView = useInView(ref, { once: true, margin: '-80px' });
+  const [count, setCount] = useState(0);
+  useEffect(() => {
+    if (!inView) return;
+    let frame = 0;
+    const totalFrames = Math.round(duration / 16);
+    const timer = setInterval(() => {
+      frame++;
+      const progress = frame / totalFrames;
+      const eased = 1 - Math.pow(1 - progress, 3);
+      setCount(Math.min(Math.floor(eased * target), target));
+      if (frame >= totalFrames) clearInterval(timer);
+    }, 16);
+    return () => clearInterval(timer);
+  }, [inView, target, duration]);
+  return <span ref={ref}>{count.toLocaleString('pt-BR')}</span>;
+}
 
 /* ─── animation variants ─── */
 const fadeUp = {
@@ -54,15 +75,10 @@ const painPoints = [
   { icon: Star,         text: 'Gostaria de entregar trabalhos mais profissionais?' },
 ];
 
-const benefits = [
-  '+1000 Topos de Bolo',
-  'Diversos temas infantis',
-  'Temas femininos',
-  'Temas masculinos',
-  'Arquivos em alta resolução',
-  'Impressão ilimitada',
-  'Atualizações',
-  'Download imediato',
+const earningRows = [
+  { emoji: '🌱', label: 'Iniciante',    qty: 20,  price: 15, total: 300  },
+  { emoji: '🚀', label: 'Intermediário', qty: 60,  price: 18, total: 1080 },
+  { emoji: '🏆', label: 'Avançado',     qty: 150, price: 20, total: 3000 },
 ];
 
 const testimonials = [
@@ -315,28 +331,96 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── 4. BENEFITS ── */}
+      {/* ── 4. EARNINGS TABLE ── */}
       <section className="py-10 lg:py-16 px-4 sm:px-6 lg:px-8 max-w-[1400px] mx-auto">
-        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="text-center mb-7 lg:mb-10">
-          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900 mb-2">Veja tudo que você recebe</h2>
-          <p className="text-base text-gray-500">Mais de 1000 modelos profissionais prontos para imprimir.</p>
+        {/* heading */}
+        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="text-center mb-8 lg:mb-10">
+          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900 mb-3">
+            Quanto você pode faturar vendendo Topos de Bolo?
+          </h2>
+          <p className="text-base text-gray-500 max-w-2xl mx-auto">
+            Com poucos pedidos por mês você já consegue recuperar o investimento e ainda gerar uma excelente renda extra.
+          </p>
+          <p className="text-xs text-gray-400 mt-2 max-w-xl mx-auto">
+            Os valores abaixo são apenas exemplos ilustrativos para demonstrar o potencial de faturamento.
+          </p>
         </motion.div>
 
+        {/* ── DESKTOP TABLE (md+) ── */}
+        <motion.div
+          initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}
+          className="hidden md:block bg-white rounded-3xl shadow-[0_4px_28px_rgba(0,0,0,0.06)] overflow-hidden"
+        >
+          {/* header */}
+          <div className="grid grid-cols-4 bg-pink-50 px-8 py-4">
+            {['Cenário', 'Topos vendidos/mês', 'Preço médio', 'Faturamento estimado'].map((h) => (
+              <span key={h} className="text-xs font-semibold uppercase tracking-wider text-[#EC4899]">{h}</span>
+            ))}
+          </div>
+          {/* rows */}
+          {earningRows.map((row, i) => (
+            <div
+              key={i}
+              className={`grid grid-cols-4 items-center px-8 py-6 ${i < earningRows.length - 1 ? 'border-b border-gray-100' : ''} hover:bg-pink-50/30 transition-colors duration-200`}
+            >
+              <span className="text-base font-bold text-gray-800">
+                {row.emoji} {row.label}
+              </span>
+              <span className="text-base text-gray-600 font-medium">{row.qty} topos</span>
+              <span className="text-base text-gray-600 font-medium">R${row.price}</span>
+              <span className="text-2xl font-extrabold" style={{ color: '#EC4899' }}>
+                R$<CountUp target={row.total} duration={1400} />/mês
+              </span>
+            </div>
+          ))}
+        </motion.div>
+
+        {/* ── MOBILE CARDS (< md) ── */}
         <motion.div
           initial="hidden" whileInView="visible" viewport={{ once: true }} variants={stagger}
-          className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4"
+          className="flex flex-col gap-4 md:hidden"
         >
-          {benefits.map((benefit, i) => (
+          {earningRows.map((row, i) => (
             <motion.div
               key={i} variants={fadeUp}
-              className="bg-white p-5 rounded-2xl shadow-[0_4px_20px_rgb(0,0,0,0.04)] hover:shadow-[0_6px_24px_rgba(124,58,237,0.10)] transition-all duration-300 hover:scale-[1.02] flex flex-col items-center text-center gap-3"
+              className="bg-white rounded-2xl shadow-[0_4px_20px_rgba(0,0,0,0.06)] overflow-hidden"
             >
-              <div className="w-10 h-10 rounded-full bg-gradient-to-br from-[#FCE7F3] to-[#E9D5FF] flex items-center justify-center">
-                <Check className="w-5 h-5 text-[#7C3AED]" />
+              <div className="bg-pink-50 px-5 py-3">
+                <span className="text-base font-bold text-gray-800">{row.emoji} {row.label}</span>
               </div>
-              <p className="text-gray-800 font-semibold text-sm md:text-base leading-snug">{benefit}</p>
+              <div className="px-5 py-4 flex flex-col gap-3">
+                <div className="flex justify-between items-center">
+                  <span className="text-xs font-semibold uppercase tracking-wide text-gray-400">Topos vendidos/mês</span>
+                  <span className="text-sm font-semibold text-gray-700">{row.qty} topos</span>
+                </div>
+                <div className="flex justify-between items-center">
+                  <span className="text-xs font-semibold uppercase tracking-wide text-gray-400">Preço médio</span>
+                  <span className="text-sm font-semibold text-gray-700">R${row.price}</span>
+                </div>
+                <div className="flex justify-between items-center border-t border-gray-100 pt-3">
+                  <span className="text-xs font-semibold uppercase tracking-wide text-gray-400">Faturamento estimado</span>
+                  <span className="text-xl font-extrabold" style={{ color: '#EC4899' }}>
+                    R$<CountUp target={row.total} duration={1400} />/mês
+                  </span>
+                </div>
+              </div>
             </motion.div>
           ))}
+        </motion.div>
+
+        {/* callout box */}
+        <motion.div
+          initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}
+          className="mt-8"
+        >
+          <div className="rounded-2xl border border-pink-100 bg-gradient-to-r from-pink-50 to-purple-50 px-6 py-5 md:px-8 md:py-6">
+            <p className="text-base md:text-lg font-bold text-gray-800 mb-1">
+              💡 Imagine se você vender apenas 1 topo por dia...
+            </p>
+            <p className="text-sm md:text-base text-gray-600 leading-relaxed">
+              Com apenas um pequeno número de pedidos mensais, o investimento no Kit pode ser recuperado rapidamente, permitindo que você foque em aumentar sua carteira de clientes e expandir seu negócio.
+            </p>
+          </div>
         </motion.div>
       </section>
 
