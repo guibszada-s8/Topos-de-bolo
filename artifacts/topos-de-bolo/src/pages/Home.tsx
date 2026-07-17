@@ -1,4 +1,4 @@
-import { motion, useInView } from 'framer-motion';
+import { motion, useInView, type Variants, type TargetAndTransition } from 'framer-motion';
 import { useEffect, useRef, useState } from 'react';
 import {
   Check,
@@ -48,6 +48,7 @@ function GalleryCarousel() {
     const EASE_MS = 2400; // ms to ease from fast → cruise
 
     function tick(ts: number) {
+      if (!track) return;
       if (startTsRef.current === null) startTsRef.current = ts;
       const elapsed = ts - startTsRef.current;
 
@@ -135,21 +136,21 @@ function CountUp({ target, duration = 1200 }: { target: number; duration?: numbe
 }
 
 /* ─── animation variants ─── */
-const fadeUp = {
+const fadeUp: Variants = {
   hidden: { opacity: 0, y: 24 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.55, ease: 'easeOut' } },
 };
-const stagger = {
+const stagger: Variants = {
   hidden: { opacity: 0 },
   visible: { opacity: 1, transition: { staggerChildren: 0.08 } },
 };
-const floatAnim = {
+const floatAnim: { animate: TargetAndTransition } = {
   animate: {
     y: [0, -10, 0],
     transition: { duration: 5, repeat: Infinity, ease: 'easeInOut' },
   },
 };
-const canvaFloat = {
+const canvaFloat: { animate: TargetAndTransition } = {
   animate: {
     y: [0, -3, 0],
     transition: { duration: 4, repeat: Infinity, ease: 'easeInOut', delay: 0.8 },
